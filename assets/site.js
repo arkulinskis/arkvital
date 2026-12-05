@@ -246,7 +246,8 @@
       if (play) audio.play().catch(function () {});
       save(true);
     }
-    function fmt(s) { var m = Math.max(1, Math.round(s / 60)); return m < 60 ? m + " min" : Math.floor(m / 60) + " h " + (m % 60) + " min"; }
+    var ru = document.documentElement.lang === "ru", MIN = ru ? " мин" : " min", HR = ru ? " ч " : " h ";
+    function fmt(s) { var m = Math.max(1, Math.round(s / 60)); return m < 60 ? m + MIN : Math.floor(m / 60) + HR + (m % 60) + MIN; }
     box.addEventListener("toggle", function () {
       if (!box.open || loaded) return;
       loaded = true;
