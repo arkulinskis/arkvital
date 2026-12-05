@@ -290,7 +290,6 @@
 "on better work": "para trabajar mejor",
 "Books": "Libros",
 "Two books to get you unstuck.": "Dos libros para desatascarte.",
-"Story-driven, backed by research, and built to be used, not just read. Each one hands you tools you can try the same day. Free to download as PDF, or as EPUB for Apple Books, Kobo and Kindle. No sign-up.": "Basados en historias, respaldados por la investigación y hechos para usarse, no solo para leerse. Cada uno te da herramientas para probar el mismo día. Descarga gratuita en PDF, o en EPUB para Apple Books, Kobo y Kindle. Sin registro. (Libros en inglés, francés, ruso y letón.)",
 "Download Adds Up to 180 (PDF)": "Descargar Adds Up to 180 (PDF)",
 "Cover of Adds Up to 180 by Arkvital": "Portada de Adds Up to 180, de Arkvital",
 "SELF-HELP · GRATITUDE · HOPE": "AUTOAYUDA · GRATITUD · ESPERANZA",
@@ -375,7 +374,6 @@
 "arkvital.com is the website of Vitalijs Arkulinskis, doing business as Arkvital, in Montréal, Québec, Canada. I’m responsible for the personal information described here and I’m the person in charge of protecting it. You can reach me at": "arkvital.com es el sitio web de Vitalijs Arkulinskis, que opera como Arkvital, en Montreal, Quebec, Canadá. Soy responsable de la información personal descrita aquí y de su protección. Puedes escribirme a",
 "What this site collects": "Lo que recoge este sitio",
 "Nothing you type.": "Nada de lo que escribes.",
-"There are no forms, no accounts and no comments here. The site itself sets no cookies and stores nothing in your browser. It has no analytics, tracking pixels or advertising.": "Aquí no hay formularios, cuentas ni comentarios. El sitio no instala cookies ni guarda nada en tu navegador. No tiene analítica, píxeles de seguimiento ni publicidad.",
 "Technical logs.": "Registros técnicos.",
 "The pages are served by Firebase Hosting (Google LLC, United States). Like any web host, it briefly records technical details of each visit, such as your IP address, browser type and the pages requested, to deliver the site and keep it secure.": "Las páginas se sirven desde Firebase Hosting (Google LLC, Estados Unidos). Como cualquier alojamiento web, registra brevemente detalles técnicos de cada visita, como tu dirección IP, el tipo de navegador y las páginas solicitadas, para entregar el sitio y mantenerlo seguro.",
 "Typefaces.": "Tipografías.",
@@ -428,5 +426,14 @@
 "Other languages:": "Otros idiomas:",
 "Achievement, Appreciation, Hope, and the big loud AAH that holds them together": "Logro, aprecio, esperanza y el gran «AAH» que los une",
 "Free QA training with certificates: test automation, flaky tests, AI-assisted testing, LLM evals and red teaming, security, accessibility and QA leadership.": "Formación gratuita en control de calidad con certificados: automatización de pruebas, pruebas inestables, pruebas asistidas por IA, evaluaciones y red teaming de modelos de lenguaje, seguridad, accesibilidad y liderazgo de calidad.",
-"1,000 voiced B2B sales objections with model answers. Hear the buyer, record your answer, hear what works for that medium.": "1.000 objeciones de venta B2B grabadas con respuestas modelo. Escucha al comprador, graba tu respuesta y descubre qué funciona en ese canal."
+"1,000 voiced B2B sales objections with model answers. Hear the buyer, record your answer, hear what works for that medium.": "1.000 objeciones de venta B2B grabadas con respuestas modelo. Escucha al comprador, graba tu respuesta y descubre qué funciona en ese canal.",
+"Story-driven, backed by research, and built to be used, not just read. Each one hands you tools you can try the same day. Free to download as PDF, or as EPUB for Apple Books, Kobo and Kindle, and free to listen to as audiobooks. No sign-up.": "Basados en historias, respaldados por la investigación y hechos para usarse, no solo para leerse. Cada uno te da herramientas para probar el mismo día. Descarga gratuita en PDF, o en EPUB para Apple Books, Kobo y Kindle, y audiolibros gratis para escuchar. Sin registro. (Libros en inglés, francés, ruso y letón.)",
+"Listen to the audiobook": "Escuchar el audiolibro",
+"Download the audiobook": "Descargar el audiolibro",
+"Read by an AI voice. Listen here, or download the M4B file for Apple Books and most audiobook apps.": "Leído por una voz de IA. Escúchalo aquí o descarga el archivo M4B para Apple Books y la mayoría de las apps de audiolibros.",
+"Audiobooks.": "Audiolibros.",
+"The audiobook players on the Interests page load nothing until you open one. Then your browser fetches the chapter list and the audio from Cloudflare (Cloudflare, Inc., United States), which receives your IP address and browser details to deliver the files.": "Los reproductores de audiolibros de la página Intereses no cargan nada hasta que abres uno. Entonces tu navegador descarga la lista de capítulos y el audio desde Cloudflare (Cloudflare, Inc., Estados Unidos), que recibe tu dirección IP y los datos de tu navegador para entregar los archivos.",
+"2 h 50 min · 41 tracks · M4B 89 MB": "2 h 50 min · 41 pistas · M4B 89 MB",
+"3 h 23 min · 55 tracks · M4B 105 MB": "3 h 23 min · 55 pistas · M4B 105 MB",
+"There are no forms, no accounts and no comments here. The site itself sets no cookies. The only thing it keeps in your browser is where you stopped in an audiobook, so you can carry on from there. That never leaves your device. It has no analytics, tracking pixels or advertising.": "Aquí no hay formularios, cuentas ni comentarios. El sitio no instala cookies. Lo único que guarda en tu navegador es dónde te quedaste en un audiolibro, para que sigas desde ahí. Eso nunca sale de tu dispositivo. No tiene analítica, píxeles de seguimiento ni publicidad."
 }

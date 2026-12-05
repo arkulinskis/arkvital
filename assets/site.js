@@ -218,3 +218,63 @@
   document.addEventListener("click", function (e) { closeAll(e.target.closest && e.target.closest(".site-header details")); });
   document.addEventListener("keydown", function (e) { if (e.key === "Escape") closeAll(null); });
 })();
+
+// Audiobook players (Interests page): chapters + audio stream from the arkvital-media Worker on Cloudflare R2,
+// only once a player is opened. The place you stopped (chapter + second) is kept in localStorage per edition.
+(function () {
+  document.querySelectorAll("details.audiobook[data-src]").forEach(function (box) {
+    var base = box.dataset.src, audio = box.querySelector("audio"), list = box.querySelector(".audiobook-chapters");
+    var key = "audiobook:" + base.split("/").filter(Boolean).pop(), chapters = [], cur = -1, loaded = false, lastSave = 0;
+    function load() { try { return JSON.parse(localStorage.getItem(key)) || null; } catch (e) { return null; } }
+    function save(force) {
+      var now = Date.now();
+      if (!force && now - lastSave < 5000) return;
+      lastSave = now;
+      try { localStorage.setItem(key, JSON.stringify({ n: cur, t: Math.floor(audio.currentTime || 0) })); } catch (e) {}
+    }
+    function pick(i, at, play) {
+      if (i < 0 || i >= chapters.length) return;
+      cur = i;
+      audio.src = base + chapters[i].file;
+      if (at) {
+        audio.addEventListener("loadedmetadata", function seek() { audio.currentTime = at; audio.removeEventListener("loadedmetadata", seek); });
+        audio.preload = "metadata";
+      }
+      list.querySelectorAll("button").forEach(function (b, j) {
+        if (j === i) b.setAttribute("aria-current", "true"); else b.removeAttribute("aria-current");
+      });
+      if (play) audio.play().catch(function () {});
+      save(true);
+    }
+    function fmt(s) { var m = Math.max(1, Math.round(s / 60)); return m < 60 ? m + " min" : Math.floor(m / 60) + " h " + (m % 60) + " min"; }
+    box.addEventListener("toggle", function () {
+      if (!box.open || loaded) return;
+      loaded = true;
+      fetch(base + "chapters.json").then(function (r) { return r.json(); }).then(function (d) {
+        chapters = d.chapters;
+        chapters.forEach(function (c, i) {
+          var li = document.createElement("li"), b = document.createElement("button");
+          b.type = "button";
+          b.innerHTML = "<span></span><small></small>";
+          b.firstChild.textContent = c.title;
+          b.lastChild.textContent = fmt(c.seconds);
+          b.addEventListener("click", function () { pick(i, 0, true); });
+          li.appendChild(b);
+          list.appendChild(li);
+        });
+        var last = load();
+        if (last && last.n >= 0 && last.n < chapters.length) {
+          pick(last.n, last.t, false);
+          var btn = list.querySelectorAll("button")[last.n];
+          if (btn) list.scrollTop = btn.offsetTop - list.offsetTop - 8;
+        } else pick(0, 0, false);
+      }).catch(function () { loaded = false; });
+    });
+    audio.addEventListener("timeupdate", function () { save(false); });
+    audio.addEventListener("pause", function () { save(true); });
+    audio.addEventListener("ended", function () {
+      if (cur + 1 < chapters.length) pick(cur + 1, 0, true);
+      else { cur = 0; try { localStorage.removeItem(key); } catch (e) {} }
+    });
+  });
+})();

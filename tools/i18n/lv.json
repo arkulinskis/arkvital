@@ -290,7 +290,6 @@
 "on better work": "par labāku darbu",
 "Books": "Grāmatas",
 "Two books to get you unstuck.": "Divas grāmatas, kas palīdzēs izkustēties no vietas.",
-"Story-driven, backed by research, and built to be used, not just read. Each one hands you tools you can try the same day. Free to download as PDF, or as EPUB for Apple Books, Kobo and Kindle. No sign-up.": "Balstītas stāstos, pamatotas pētījumos un veidotas lietošanai, ne tikai lasīšanai. Katra dod rīkus, ko izmēģināt tajā pašā dienā. Bezmaksas lejupielāde PDF vai EPUB formātā Apple Books, Kobo un Kindle. Bez reģistrācijas. Latviešu, angļu, franču un krievu valodā.",
 "Download Adds Up to 180 (PDF)": "Lejupielādēt Adds Up to 180 (PDF)",
 "Cover of Adds Up to 180 by Arkvital": "Grāmatas Adds Up to 180 vāks, autors Arkvital",
 "SELF-HELP · GRATITUDE · HOPE": "PAŠPALĪDZĪBA · PATEICĪBA · CERĪBA",
@@ -375,7 +374,6 @@
 "arkvital.com is the website of Vitalijs Arkulinskis, doing business as Arkvital, in Montréal, Québec, Canada. I’m responsible for the personal information described here and I’m the person in charge of protecting it. You can reach me at": "arkvital.com ir Vitālija Arkulinska vietne, kurš darbojas ar nosaukumu Arkvital Monreālā, Kvebekā, Kanādā. Es esmu atbildīgs par šeit aprakstīto personas informāciju un tās aizsardzību. Ar mani var sazināties",
 "What this site collects": "Ko šī vietne vāc",
 "Nothing you type.": "Neko no tā, ko ievadāt.",
-"There are no forms, no accounts and no comments here. The site itself sets no cookies and stores nothing in your browser. It has no analytics, tracking pixels or advertising.": "Šeit nav formu, kontu un komentāru. Pati vietne neiestata sīkdatnes un neko neglabā jūsu pārlūkā. Tai nav analītikas, izsekošanas pikseļu vai reklāmas.",
 "Technical logs.": "Tehniskie žurnāli.",
 "The pages are served by Firebase Hosting (Google LLC, United States). Like any web host, it briefly records technical details of each visit, such as your IP address, browser type and the pages requested, to deliver the site and keep it secure.": "Lapas pasniedz Firebase Hosting (Google LLC, ASV). Kā jebkurš tīmekļa mitinātājs, tas īslaicīgi reģistrē katra apmeklējuma tehniskās detaļas, piemēram, jūsu IP adresi, pārlūka veidu un pieprasītās lapas, lai piegādātu vietni un uzturētu to drošu.",
 "Typefaces.": "Burtveidoli.",
@@ -429,5 +427,14 @@
 "Other languages:": "Citas valodas:",
 "Achievement, Appreciation, Hope, and the big loud AAH that holds them together": "Sasniegums, atzinība, cerība, un lielais, skaļais “AAH”, kas tos satur kopā",
 "Free QA training with certificates: test automation, flaky tests, AI-assisted testing, LLM evals and red teaming, security, accessibility and QA leadership.": "Bezmaksas kvalitātes nodrošināšanas apmācība ar sertifikātiem: testu automatizācija, nestabili testi, testēšana ar mākslīgā intelekta palīdzību, valodas modeļu novērtēšana un red teaming, drošība, piekļūstamība un kvalitātes vadība.",
-"1,000 voiced B2B sales objections with model answers. Hear the buyer, record your answer, hear what works for that medium.": "1000 ierunātu B2B pārdošanas iebildumu ar parauga atbildēm. Uzklausi pircēju, ieraksti savu atbildi un uzzini, kas darbojas šajā saziņas veidā."
+"1,000 voiced B2B sales objections with model answers. Hear the buyer, record your answer, hear what works for that medium.": "1000 ierunātu B2B pārdošanas iebildumu ar parauga atbildēm. Uzklausi pircēju, ieraksti savu atbildi un uzzini, kas darbojas šajā saziņas veidā.",
+"Story-driven, backed by research, and built to be used, not just read. Each one hands you tools you can try the same day. Free to download as PDF, or as EPUB for Apple Books, Kobo and Kindle, and free to listen to as audiobooks. No sign-up.": "Balstītas stāstos, pamatotas pētījumos un veidotas lietošanai, ne tikai lasīšanai. Katra dod rīkus, ko izmēģināt tajā pašā dienā. Bezmaksas lejupielāde PDF vai EPUB formātā Apple Books, Kobo un Kindle, kā arī bezmaksas audiogrāmatas. Bez reģistrācijas. Latviešu, angļu, franču un krievu valodā.",
+"Listen to the audiobook": "Klausīties audiogrāmatu",
+"Download the audiobook": "Lejupielādēt audiogrāmatu",
+"Read by an AI voice. Listen here, or download the M4B file for Apple Books and most audiobook apps.": "Lasa mākslīgā intelekta balss. Klausieties šeit vai lejupielādējiet M4B failu lietotnei Apple Books un lielākajai daļai audiogrāmatu lietotņu.",
+"Audiobooks.": "Audiogrāmatas.",
+"The audiobook players on the Interests page load nothing until you open one. Then your browser fetches the chapter list and the audio from Cloudflare (Cloudflare, Inc., United States), which receives your IP address and browser details to deliver the files.": "Audiogrāmatu atskaņotāji lapā “Intereses” neko neielādē, kamēr jūs kādu neatverat. Tad jūsu pārlūks saņem nodaļu sarakstu un audio no Cloudflare (Cloudflare, Inc., ASV), kas saņem jūsu IP adresi un pārlūka datus, lai piegādātu failus.",
+"2 h 50 min · 41 tracks · M4B 89 MB": "2 h 50 min · 41 celiņš · M4B 89 MB",
+"3 h 23 min · 55 tracks · M4B 105 MB": "3 h 23 min · 55 celiņi · M4B 105 MB",
+"There are no forms, no accounts and no comments here. The site itself sets no cookies. The only thing it keeps in your browser is where you stopped in an audiobook, so you can carry on from there. That never leaves your device. It has no analytics, tracking pixels or advertising.": "Šeit nav formu, kontu un komentāru. Pati vietne neiestata sīkdatnes. Vienīgais, ko tā glabā jūsu pārlūkā, ir vieta, kur apstājāties audiogrāmatā, lai varētu turpināt no turienes. Tas nekad nepamet jūsu ierīci. Tai nav analītikas, izsekošanas pikseļu vai reklāmas."
 }

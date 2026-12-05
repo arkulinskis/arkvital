@@ -307,6 +307,23 @@ def book_meta(slug, lang, chapters):
             f"{_plural(chapters, 'nodaļa', '', 'nodaļas', 'lv')} · PDF {mb} MB · EPUB {kb} KB")
 
 
+def audiobook_meta(edition, lang):
+    """'2 h 50 min · 41 tracks · M4B 85 MB' in the page language, from ../audiobooks/<edition> (None if not made)."""
+    ch, m4b = HERE.parent / "audiobooks" / edition / "chapters.json", HERE.parent / "audiobooks" / edition / f"{edition}.m4b"
+    if not ch.exists() or not m4b.exists():
+        return None
+    d = json.loads(ch.read_text(encoding="utf-8"))
+    sec, n, mb = sum(c["seconds"] for c in d["chapters"]), len(d["chapters"]), round(m4b.stat().st_size / 1e6)
+    h, m = int(sec // 3600), round(sec % 3600 / 60)
+    if lang == "ru":
+        return f"{h} ч {m} мин · {n} {_plural(n, 'трек', 'трека', 'треков', 'ru')} · M4B {mb} МБ"
+    if lang == "lv":
+        return f"{h} h {m} min · {n} {_plural(n, 'celiņš', '', 'celiņi', 'lv')} · M4B {mb} MB"
+    if lang == "fr":
+        return f"{h} h {m} min · {n} pistes · M4B {mb} Mo"
+    return f"{h} h {m} min · {n} tracks · M4B {mb} MB"
+
+
 def localize_books(text, lang):
     """Swap each book card on a translated page to that language's edition and list the other languages."""
     def card(m):
@@ -333,6 +350,12 @@ def localize_books(text, lang):
         art = art.replace("d’Ça", "de Ça")   # French elision: « couverture de Ça fait 180 »
         art = re.sub(r'<p class="book-sub">.*?</p>', f'<p class="book-sub">{html.escape(sub, quote=False)}</p>', art, flags=re.S)
         art = re.sub(r'<p class="book-meta">.*?</p>', f'<p class="book-meta">{book_meta(f"{slug}-{lang}", lang, chapters)}</p>', art, flags=re.S)
+        # audiobook player: this language's recording on R2 (tools/books/audiobook.py + audiobook_r2.py)
+        ab = audiobook_meta(f"{slug}-{lang}", lang)
+        if ab:
+            art = art.replace(f"/books/{slug}/{slug}.m4b", f"/books/{slug}-{lang}/{slug}-{lang}.m4b")
+            art = art.replace(f"/books/{slug}/", f"/books/{slug}-{lang}/")
+            art = re.sub(r'<p class="book-meta audiobook-meta">.*?</p>', f'<p class="book-meta audiobook-meta">{ab}</p>', art, flags=re.S)
         return art
     return re.sub(r'<article class="book">.*?</article>', card, text, flags=re.S)
 

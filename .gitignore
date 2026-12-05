@@ -32,3 +32,5 @@ assets/images/mbr-121x121.png
 # Book build scratch files
 tools/books/build/
 __pycache__/
+.wrangler/
+tools/books/.audiobook-r2.json
