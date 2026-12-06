@@ -43,7 +43,8 @@ The same list as a web page: https://arkvital.com/apps.html
 
 - [Add a Robot](https://addarobot.com/): Build a camera robot on wheels with a Raspberry Pi, an Arduino or an old phone, install it with one command, and drive it live from any browser over WebRTC.
 - [Adorable Science](https://adorablescience.com/): Fuzzy-hearted, well-sourced science news written by the community. Anyone can write an article; Lab Directors review every one before it is published.
-- [AI Expert](https://aiexpert.anvil.app/): Free AI engineering training and certification: context engineering, production RAG, agents, evals, security and LLMOps, with drills, labs and real incident files.
+- [Agent Studio](https://pitch-for-rxchainge.anvil.app/): Build a talking, bilingual agent from one expert's notes. Every answer is drafted from their sources and approved by them before it goes live.
+- [AI Expert](https://aiexpert.anvil.app/): Free AI engineering training and certificates: RAG, agents, evals, security, LLMOps, fine-tuning and AI product systems, with drills, labs and incident files.
 - [ArviStay](https://arvistay.com/): Make a beautiful Art Nouveau website for your hotel: rooms, videos, 360-degree tours, a 3D neighbourhood map and an hour-by-hour stay plan for every kind of guest.
 - [AutoAgile](https://autoagile.anvil.app/): Kanban, sprints and roadmaps for crews of humans and AI developers. Complexity-gate estimates, an agent API, and levels that unlock as your crew matures.
 - [Better Than Marketplace](https://bettermart.anvil.app/): Sell the stuff you don't need in seconds: snap a photo with your phone, give it a name, done. No categories, no forms, no fees. Browse what neighbours sell nearby.
@@ -56,6 +57,7 @@ The same list as a web page: https://arkvital.com/apps.html
 - [CarChoice](https://carchoice.anvil.app/): Filter 268 car models by price, power, range, cargo, seats, towing and features, shortlist five, search the marketplaces and spot the listing that's priced well.
 - [City Fun Time](https://city-fun-time.anvil.app/): Your real neighbourhood, rebuilt in 3D from the map. Run errands, make friends, fall in love, open businesses and take over the blocks. 150+ missions at real places.
 - [CityCrossers](https://citycrossers.com/): The walking club for people who would rather stroll 20 km than sprint 5: join group walks, plan routes with café stops, meet new people and earn points and perks.
+- [Dealcraft](https://dealcraft.anvil.app/): Free business development course with certificates: prospecting, discovery, proposals, negotiation, contracts, partnerships, market expansion and forecasting.
 - [Doremi Road](https://doremiroad.com/): A piano-learning game: play notes, chords and progressions on a MIDI keyboard, computer keys or touch screen, train your ear and conquer the Realm of Harmony.
 - [Faves Buddy](https://faves-buddy.anvil.app/): Tame your open tabs, map pins, screenshots and ideas. Faves Buddy sorts them for you without AI, shows what's near you and finds more you will love.
 - [Fillfox](https://fillfox.anvil.app/): A free form builder: write a form like a document, share a link, see every answer and where people stopped. Logic, quizzes and signatures included.
@@ -76,7 +78,7 @@ The same list as a web page: https://arkvital.com/apps.html
 - [MonShop](https://monshop.ca/): See what independent shops, cafés and restaurants near you have today, from real shelf photos and specials, and get 5% off where you are a regular.
 - [MrBigStage](https://mrbigstage.anvil.app/): Step onto a big stage in VR, give your talk to a 3D audience and get coached on your voice: pace, pauses, fillers, pitch, volume and eye contact.
 - [OScreenplay](https://oscreenplay.com/): Write the screenplay you keep putting off: story sparks you can remix, characters that react like people, two timelines, structure guides and a proper script editor.
-- [Osinty](https://osinty.anvil.app/): Learn open-source intelligence (OSINT) the way private investigators use it: 24 lessons, realistic fictional case files, a field kit of tools and your own casebook.
+- [Osinty](https://osinty.anvil.app/): Learn open-source intelligence (OSINT) the way private investigators use it: 42 lessons, realistic fictional case files, a field kit of tools and your own casebook.
 - [Parapeet](https://parapeet.com/): Learn everyday French, Spanish and Italian phrases in ten moods: to your boss, a client, a sad friend, your lover. Swipe, play short lessons, keep your streak.
 - [PerfectCast](https://perfectcast.anvil.app/): Fan-cast the newest romantasy books: every character, your dream celebrity collage, and what the whole fandom picks. Swoon over and comment on other readers' casts.
 - [PhotoHunt](https://photohunt.anvil.app/): Make a photo scavenger hunt in five minutes: snap things at home, kids scan a QR code and race to find and photograph them.

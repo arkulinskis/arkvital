@@ -264,39 +264,7 @@
 "page": "index.html"
 },
 {
-"text": "I’ve built 61 live apps for businesses, learners, families and creators. Here are three, picked at random.",
-"page": "index.html"
-},
-{
-"text": "Learn something",
-"page": "index.html"
-},
-{
-"text": "C-Suite Coach",
-"page": "index.html"
-},
-{
-"text": "Executive training for the C-suite: real business cases, boardroom challenges and spaced-repetition drills. Earn C-Suite Coach Institute certificates.",
-"page": "index.html"
-},
-{
-"text": "csuite-coach.anvil.app ↗",
-"page": "index.html"
-},
-{
-"text": "Make music, video and art",
-"page": "index.html"
-},
-{
-"text": "Make Your Own Clothes",
-"page": "index.html"
-},
-{
-"text": "Draft made-to-measure sewing patterns, redraw them, sew them in 3D on a mannequin with your measurements, and follow a step-by-step making book.",
-"page": "index.html"
-},
-{
-"text": "make-my-clothes.anvil.app ↗",
+"text": "I’ve built 64 live apps for businesses, learners, families and creators. Here are three, picked at random.",
 "page": "index.html"
 },
 {
@@ -304,15 +272,47 @@
 "page": "index.html"
 },
 {
-"text": "Service Request",
+"text": "Fun To Plan",
 "page": "index.html"
 },
 {
-"text": "Post a bounty and get help from a neighbour: leaves, snow, junk, moving and 40 other jobs from $20. Pay in cash or Interac e-Transfer, with a quality bonus.",
+"text": "A shared family board for 2 to 4 people: chores, events and wish lists, family chat, recurring tasks that take turns, and brownie points for getting things done.",
 "page": "index.html"
 },
 {
-"text": "service-request.anvil.app ↗",
+"text": "funtoplan.com ↗",
+"page": "index.html"
+},
+{
+"text": "Games and fun",
+"page": "index.html"
+},
+{
+"text": "PhotoHunt",
+"page": "index.html"
+},
+{
+"text": "Make a photo scavenger hunt in five minutes: snap things at home, kids scan a QR code and race to find and photograph them.",
+"page": "index.html"
+},
+{
+"text": "photohunt.anvil.app ↗",
+"page": "index.html"
+},
+{
+"text": "Make music, video and art",
+"page": "index.html"
+},
+{
+"text": "VideoBlog Buddy",
+"page": "index.html"
+},
+{
+"text": "Record your screen and camera, edit, and publish YouTube videos, Shorts and Reels about the apps you build. All in the browser; recordings never leave your computer.",
+"page": "index.html"
+},
+{
+"text": "videoblog-buddy.anvil.app ↗",
 "page": "index.html"
 },
 {
@@ -320,7 +320,7 @@
 "page": "index.html"
 },
 {
-"text": "See all 61 apps",
+"text": "See all 64 apps",
 "page": "index.html"
 },
 {
@@ -404,7 +404,11 @@
 "page": "index.html"
 },
 {
-"text": "Free AI engineering training and certification: context engineering, production RAG, agents, evals, security and LLMOps, with drills, labs and real incident files.",
+"text": "Learn something",
+"page": "index.html"
+},
+{
+"text": "Free AI engineering training and certificates: RAG, agents, evals, security, LLMOps, fine-tuning and AI product systems, with drills, labs and incident files.",
 "page": "index.html"
 },
 {
@@ -436,7 +440,7 @@
 "page": "index.html"
 },
 {
-"text": "Games and fun",
+"text": "Executive training for the C-suite: real business cases, boardroom challenges and spaced-repetition drills. Earn C-Suite Coach Institute certificates.",
 "page": "index.html"
 },
 {
@@ -460,6 +464,10 @@
 "page": "index.html"
 },
 {
+"text": "Free business development course with certificates: prospecting, discovery, proposals, negotiation, contracts, partnerships, market expansion and forecasting.",
+"page": "index.html"
+},
+{
 "text": "A piano-learning game: play notes, chords and progressions on a MIDI keyboard, computer keys or touch screen, train your ear and conquer the Realm of Harmony.",
 "page": "index.html"
 },
@@ -469,10 +477,6 @@
 },
 {
 "text": "A free form builder: write a form like a document, share a link, see every answer and where people stopped. Logic, quizzes and signatures included.",
-"page": "index.html"
-},
-{
-"text": "A shared family board for 2 to 4 people: chores, events and wish lists, family chat, recurring tasks that take turns, and brownie points for getting things done.",
 "page": "index.html"
 },
 {
@@ -512,6 +516,10 @@
 "page": "index.html"
 },
 {
+"text": "Draft made-to-measure sewing patterns, redraw them, sew them in 3D on a mannequin with your measurements, and follow a step-by-step making book.",
+"page": "index.html"
+},
+{
 "text": "Describe your business and get copy-ready AI prompts for ads, Google Maps, SEO, content and reporting, in the order an ad agency would do the work.",
 "page": "index.html"
 },
@@ -532,7 +540,7 @@
 "page": "index.html"
 },
 {
-"text": "Learn open-source intelligence (OSINT) the way private investigators use it: 24 lessons, realistic fictional case files, a field kit of tools and your own casebook.",
+"text": "Learn open-source intelligence (OSINT) the way private investigators use it: 42 lessons, realistic fictional case files, a field kit of tools and your own casebook.",
 "page": "index.html"
 },
 {
@@ -541,10 +549,6 @@
 },
 {
 "text": "Fan-cast the newest romantasy books: every character, your dream celebrity collage, and what the whole fandom picks. Swoon over and comment on other readers' casts.",
-"page": "index.html"
-},
-{
-"text": "Make a photo scavenger hunt in five minutes: snap things at home, kids scan a QR code and race to find and photograph them.",
 "page": "index.html"
 },
 {
@@ -584,6 +588,14 @@
 "page": "index.html"
 },
 {
+"text": "1,000 voiced B2B sales objections with model answers. Hear the buyer, record your answer, hear what works for that medium.",
+"page": "index.html"
+},
+{
+"text": "Post a bounty and get help from a neighbour: leaves, snow, junk, moving and 40 other jobs from $20. Pay in cash or Interac e-Transfer, with a quality bonus.",
+"page": "index.html"
+},
+{
 "text": "Upload an Excel workbook with its tables, formulas, rules and VBA macros and get a web app plus a small Python server that runs on your local network.",
 "page": "index.html"
 },
@@ -609,10 +621,6 @@
 },
 {
 "text": "Dinner, decided. Topameal picks quick one-pan toppers for the rice, pasta and potatoes you already have, and writes your shopping list for the week.",
-"page": "index.html"
-},
-{
-"text": "Record your screen and camera, edit, and publish YouTube videos, Shorts and Reels about the apps you build. All in the browser; recordings never leave your computer.",
 "page": "index.html"
 },
 {
@@ -924,7 +932,7 @@
 "page": "projects.html"
 },
 {
-"text": "See all 61 apps →",
+"text": "See all 64 apps →",
 "page": "projects.html"
 },
 {
@@ -1172,7 +1180,7 @@
 "page": "projects.html"
 },
 {
-"text": "Browse all 61 apps →",
+"text": "Browse all 64 apps →",
 "page": "projects.html"
 },
 {
@@ -1188,7 +1196,7 @@
 "page": "projects.html"
 },
 {
-"text": "61 web apps made by Vitalijs Arkulinskis (Arkvital, Montreal): business tools, learning apps, music and video studios, games and everyday helpers.",
+"text": "64 web apps made by Vitalijs Arkulinskis (Arkvital, Montreal): business tools, learning apps, music and video studios, games and everyday helpers.",
 "page": "apps.html"
 },
 {
@@ -1204,7 +1212,7 @@
 "page": "apps.html"
 },
 {
-"text": "61 live web apps, made by Arkvital in Montreal. They all run in the browser, with nothing to install. Open any of them to try it.",
+"text": "64 live web apps, made by Arkvital in Montreal. They all run in the browser, with nothing to install. Open any of them to try it.",
 "page": "apps.html"
 },
 {
@@ -1352,7 +1360,23 @@
 "page": "apps.html"
 },
 {
+"text": "C-Suite Coach",
+"page": "apps.html"
+},
+{
+"text": "csuite-coach.anvil.app ↗",
+"page": "apps.html"
+},
+{
 "text": "caf-guide.anvil.app ↗",
+"page": "apps.html"
+},
+{
+"text": "Dealcraft",
+"page": "apps.html"
+},
+{
+"text": "dealcraft.anvil.app ↗",
 "page": "apps.html"
 },
 {
@@ -1416,6 +1440,14 @@
 "page": "apps.html"
 },
 {
+"text": "Sales Objections Trainer",
+"page": "apps.html"
+},
+{
+"text": "salesobjections.anvil.app ↗",
+"page": "apps.html"
+},
+{
 "text": "Spoken Miles",
 "page": "apps.html"
 },
@@ -1440,6 +1472,14 @@
 "page": "apps.html"
 },
 {
+"text": "Make Your Own Clothes",
+"page": "apps.html"
+},
+{
+"text": "make-my-clothes.anvil.app ↗",
+"page": "apps.html"
+},
+{
 "text": "oscreenplay.com ↗",
 "page": "apps.html"
 },
@@ -1457,14 +1497,6 @@
 },
 {
 "text": "toonyloony.com ↗",
-"page": "apps.html"
-},
-{
-"text": "VideoBlog Buddy",
-"page": "apps.html"
-},
-{
-"text": "videoblog-buddy.anvil.app ↗",
 "page": "apps.html"
 },
 {
@@ -1504,14 +1536,6 @@
 "page": "apps.html"
 },
 {
-"text": "Fun To Plan",
-"page": "apps.html"
-},
-{
-"text": "funtoplan.com ↗",
-"page": "apps.html"
-},
-{
 "text": "Health Booker",
 "page": "apps.html"
 },
@@ -1529,6 +1553,14 @@
 },
 {
 "text": "poundfighter.com ↗",
+"page": "apps.html"
+},
+{
+"text": "Service Request",
+"page": "apps.html"
+},
+{
+"text": "service-request.anvil.app ↗",
 "page": "apps.html"
 },
 {
@@ -1596,14 +1628,6 @@
 "page": "apps.html"
 },
 {
-"text": "PhotoHunt",
-"page": "apps.html"
-},
-{
-"text": "photohunt.anvil.app ↗",
-"page": "apps.html"
-},
-{
 "text": "QuickyBricks",
 "page": "apps.html"
 },
@@ -1625,6 +1649,18 @@
 },
 {
 "text": "addarobot.com ↗",
+"page": "apps.html"
+},
+{
+"text": "Agent Studio",
+"page": "apps.html"
+},
+{
+"text": "Build a talking, bilingual agent from one expert's notes. Every answer is drafted from their sources and approved by them before it goes live.",
+"page": "apps.html"
+},
+{
+"text": "pitch-for-rxchainge.anvil.app ↗",
 "page": "apps.html"
 },
 {
@@ -1708,7 +1744,7 @@
 "page": "blogs.html"
 },
 {
-"text": "Story-driven, backed by research, and built to be used, not just read. Each one hands you tools you can try the same day. Free to download as PDF, or as EPUB for Apple Books, Kobo and Kindle. No sign-up.",
+"text": "Story-driven, backed by research, and built to be used, not just read. Each one hands you tools you can try the same day. Free to download as PDF, or as EPUB for Apple Books, Kobo and Kindle, and free to listen to as audiobooks. No sign-up.",
 "page": "blogs.html"
 },
 {
@@ -1752,6 +1788,22 @@
 "page": "blogs.html"
 },
 {
+"text": "Listen to the audiobook",
+"page": "blogs.html"
+},
+{
+"text": "2 h 50 min · 41 tracks · M4B 89 MB",
+"page": "blogs.html"
+},
+{
+"text": "Read by an AI voice. Listen here, or download the M4B file for Apple Books and most audiobook apps.",
+"page": "blogs.html"
+},
+{
+"text": "Download the audiobook",
+"page": "blogs.html"
+},
+{
 "text": "Other languages:",
 "page": "blogs.html"
 },
@@ -1785,6 +1837,10 @@
 },
 {
 "text": "158 pages · 41 chapters · PDF 2.4 MB · EPUB 250 KB",
+"page": "blogs.html"
+},
+{
+"text": "3 h 23 min · 55 tracks · M4B 105 MB",
 "page": "blogs.html"
 },
 {
@@ -2076,7 +2132,7 @@
 "page": "privacy.html"
 },
 {
-"text": "There are no forms, no accounts and no comments here. The site itself sets no cookies and stores nothing in your browser. It has no analytics, tracking pixels or advertising.",
+"text": "There are no forms, no accounts and no comments here. The site itself sets no cookies. The only thing it keeps in your browser is where you stopped in an audiobook, so you can carry on from there. That never leaves your device. It has no analytics, tracking pixels or advertising.",
 "page": "privacy.html"
 },
 {
@@ -2101,6 +2157,14 @@
 },
 {
 "text": "The Interests page shows two YouTube videos. They stay as plain pictures until you press play. Only then does your browser load the player from YouTube (Google LLC, United States, in its privacy-enhanced mode), which receives your IP address and browser details and may store information in your browser under Google’s own privacy policy.",
+"page": "privacy.html"
+},
+{
+"text": "Audiobooks.",
+"page": "privacy.html"
+},
+{
+"text": "The audiobook players on the Interests page load nothing until you open one. Then your browser fetches the chapter list and the audio from Cloudflare (Cloudflare, Inc., United States), which receives your IP address and browser details to deliver the files.",
 "page": "privacy.html"
 },
 {
