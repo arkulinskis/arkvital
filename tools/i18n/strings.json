@@ -264,39 +264,23 @@
 "page": "index.html"
 },
 {
-"text": "I’ve built 64 live apps for businesses, learners, families and creators. Here are three, picked at random.",
+"text": "I’ve built 65 live apps for businesses, learners, families and creators. Here are three, picked at random.",
 "page": "index.html"
 },
 {
-"text": "Health and everyday life",
+"text": "Handy tools",
 "page": "index.html"
 },
 {
-"text": "Fun To Plan",
+"text": "Logsteps",
 "page": "index.html"
 },
 {
-"text": "A shared family board for 2 to 4 people: chores, events and wish lists, family chat, recurring tasks that take turns, and brownie points for getting things done.",
+"text": "Walk a room with your phone and get a 3D model you can replay, measure, pin notes on, share with a link and edit on your computer.",
 "page": "index.html"
 },
 {
-"text": "funtoplan.com ↗",
-"page": "index.html"
-},
-{
-"text": "Games and fun",
-"page": "index.html"
-},
-{
-"text": "PhotoHunt",
-"page": "index.html"
-},
-{
-"text": "Make a photo scavenger hunt in five minutes: snap things at home, kids scan a QR code and race to find and photograph them.",
-"page": "index.html"
-},
-{
-"text": "photohunt.anvil.app ↗",
+"text": "logsteps.com ↗",
 "page": "index.html"
 },
 {
@@ -304,15 +288,31 @@
 "page": "index.html"
 },
 {
-"text": "VideoBlog Buddy",
+"text": "Reelstuber",
 "page": "index.html"
 },
 {
-"text": "Record your screen and camera, edit, and publish YouTube videos, Shorts and Reels about the apps you build. All in the browser; recordings never leave your computer.",
+"text": "Drop in a long video: Reelstuber finds the best moments, reframes them to 9:16, adds word-by-word captions and exports MP4 reels. Nothing is uploaded.",
 "page": "index.html"
 },
 {
-"text": "videoblog-buddy.anvil.app ↗",
+"text": "reelstuber.anvil.app ↗",
+"page": "index.html"
+},
+{
+"text": "Run a business",
+"page": "index.html"
+},
+{
+"text": "ArviStay",
+"page": "index.html"
+},
+{
+"text": "Make a beautiful Art Nouveau website for your hotel: rooms, videos, 360-degree tours, a 3D neighbourhood map and an hour-by-hour stay plan for every kind of guest.",
+"page": "index.html"
+},
+{
+"text": "arvistay.com ↗",
 "page": "index.html"
 },
 {
@@ -320,7 +320,7 @@
 "page": "index.html"
 },
 {
-"text": "See all 64 apps",
+"text": "See all 65 apps",
 "page": "index.html"
 },
 {
@@ -396,10 +396,6 @@
 "page": "index.html"
 },
 {
-"text": "Handy tools",
-"page": "index.html"
-},
-{
 "text": "Fuzzy-hearted, well-sourced science news written by the community. Anyone can write an article; Lab Directors review every one before it is published.",
 "page": "index.html"
 },
@@ -409,14 +405,6 @@
 },
 {
 "text": "Free AI engineering training and certificates: RAG, agents, evals, security, LLMOps, fine-tuning and AI product systems, with drills, labs and incident files.",
-"page": "index.html"
-},
-{
-"text": "Make a beautiful Art Nouveau website for your hotel: rooms, videos, 360-degree tours, a 3D neighbourhood map and an hour-by-hour stay plan for every kind of guest.",
-"page": "index.html"
-},
-{
-"text": "Run a business",
 "page": "index.html"
 },
 {
@@ -432,11 +420,19 @@
 "page": "index.html"
 },
 {
+"text": "Health and everyday life",
+"page": "index.html"
+},
+{
 "text": "How to open a small business in Montréal, step by step: barber shop, bakery, café, cleaning, trades and more. Permits, taxes, costs and a personal launch plan.",
 "page": "index.html"
 },
 {
 "text": "Play a little bao bun on a culinary journey: run errands for the neighbours, fill your bun, smash pest nests and reach the steamer across 16 worlds and 118 levels.",
+"page": "index.html"
+},
+{
+"text": "Games and fun",
 "page": "index.html"
 },
 {
@@ -480,6 +476,10 @@
 "page": "index.html"
 },
 {
+"text": "A shared family board for 2 to 4 people: chores, events and wish lists, family chat, recurring tasks that take turns, and brownie points for getting things done.",
+"page": "index.html"
+},
+{
 "text": "Track rent, expenses, mortgage and long-term profit for your rentals, and give tenants a private, tamper-evident record of messages and repairs.",
 "page": "index.html"
 },
@@ -489,6 +489,10 @@
 },
 {
 "text": "A free LinkedIn writing studio: hooks that survive the see-more fold, posts in your own voice, a calm calendar and honest analytics. Optional AI.",
+"page": "index.html"
+},
+{
+"text": "Employee records, org chart, time off, hiring with a careers page, onboarding, reviews, eNPS and HR reports in one private workspace for small companies.",
 "page": "index.html"
 },
 {
@@ -505,10 +509,6 @@
 },
 {
 "text": "Design a cartoon look-alike of your child, then read, colour, paint or print fairy tales starring them, or write your own. Nineteen stories for ages 3 to 6.",
-"page": "index.html"
-},
-{
-"text": "Walk a room with your phone and get a 3D model you can replay, measure, pin notes on, share with a link and edit on your computer.",
 "page": "index.html"
 },
 {
@@ -552,6 +552,10 @@
 "page": "index.html"
 },
 {
+"text": "Make a photo scavenger hunt in five minutes: snap things at home, kids scan a QR code and race to find and photograph them.",
+"page": "index.html"
+},
+{
 "text": "Plan a last-minute weekend dinner party on Friday: send one link, guests pick the day and say what they're bringing, and you lock in the best day. No guest accounts.",
 "page": "index.html"
 },
@@ -577,10 +581,6 @@
 },
 {
 "text": "Roll, doodle and hatch a giggly family of squishy 3D cubes. Hold hands with other players' cubes to make cube babies. A silly browser game to play with a grown-up.",
-"page": "index.html"
-},
-{
-"text": "Drop in a long video: Reelstuber finds the best moments, reframes them to 9:16, adds word-by-word captions and exports MP4 reels. Nothing is uploaded.",
 "page": "index.html"
 },
 {
@@ -621,6 +621,10 @@
 },
 {
 "text": "Dinner, decided. Topameal picks quick one-pan toppers for the rice, pasta and potatoes you already have, and writes your shopping list for the week.",
+"page": "index.html"
+},
+{
+"text": "Record your screen and camera, edit, and publish YouTube videos, Shorts and Reels about the apps you build. All in the browser; recordings never leave your computer.",
 "page": "index.html"
 },
 {
@@ -932,7 +936,7 @@
 "page": "projects.html"
 },
 {
-"text": "See all 64 apps →",
+"text": "See all 65 apps →",
 "page": "projects.html"
 },
 {
@@ -1180,7 +1184,7 @@
 "page": "projects.html"
 },
 {
-"text": "Browse all 64 apps →",
+"text": "Browse all 65 apps →",
 "page": "projects.html"
 },
 {
@@ -1196,7 +1200,7 @@
 "page": "projects.html"
 },
 {
-"text": "64 web apps made by Vitalijs Arkulinskis (Arkvital, Montreal): business tools, learning apps, music and video studios, games and everyday helpers.",
+"text": "65 web apps made by Vitalijs Arkulinskis (Arkvital, Montreal): business tools, learning apps, music and video studios, games and everyday helpers.",
 "page": "apps.html"
 },
 {
@@ -1212,19 +1216,11 @@
 "page": "apps.html"
 },
 {
-"text": "64 live web apps, made by Arkvital in Montreal. They all run in the browser, with nothing to install. Open any of them to try it.",
+"text": "65 live web apps, made by Arkvital in Montreal. They all run in the browser, with nothing to install. Open any of them to try it.",
 "page": "apps.html"
 },
 {
 "text": "App groups",
-"page": "apps.html"
-},
-{
-"text": "ArviStay",
-"page": "apps.html"
-},
-{
-"text": "arvistay.com ↗",
 "page": "apps.html"
 },
 {
@@ -1273,10 +1269,6 @@
 },
 {
 "text": "HR Platform",
-"page": "apps.html"
-},
-{
-"text": "Employee records, org chart, time off, hiring with a careers page, onboarding, reviews, eNPS and HR reports in one private workspace for small companies.",
 "page": "apps.html"
 },
 {
@@ -1456,6 +1448,18 @@
 "page": "apps.html"
 },
 {
+"text": "YourUpskill",
+"page": "apps.html"
+},
+{
+"text": "Ten focused training courses, from AI engineering, QA and product to business development, investing and the CAF, each at its own address.",
+"page": "apps.html"
+},
+{
+"text": "yourupskill.com ↗",
+"page": "apps.html"
+},
+{
 "text": "Humbeat",
 "page": "apps.html"
 },
@@ -1484,19 +1488,19 @@
 "page": "apps.html"
 },
 {
-"text": "Reelstuber",
-"page": "apps.html"
-},
-{
-"text": "reelstuber.anvil.app ↗",
-"page": "apps.html"
-},
-{
 "text": "ToonyLoony",
 "page": "apps.html"
 },
 {
 "text": "toonyloony.com ↗",
+"page": "apps.html"
+},
+{
+"text": "VideoBlog Buddy",
+"page": "apps.html"
+},
+{
+"text": "videoblog-buddy.anvil.app ↗",
 "page": "apps.html"
 },
 {
@@ -1533,6 +1537,14 @@
 },
 {
 "text": "citycrossers.com ↗",
+"page": "apps.html"
+},
+{
+"text": "Fun To Plan",
+"page": "apps.html"
+},
+{
+"text": "funtoplan.com ↗",
 "page": "apps.html"
 },
 {
@@ -1628,6 +1640,14 @@
 "page": "apps.html"
 },
 {
+"text": "PhotoHunt",
+"page": "apps.html"
+},
+{
+"text": "photohunt.anvil.app ↗",
+"page": "apps.html"
+},
+{
 "text": "QuickyBricks",
 "page": "apps.html"
 },
@@ -1677,14 +1697,6 @@
 },
 {
 "text": "faves-buddy.anvil.app ↗",
-"page": "apps.html"
-},
-{
-"text": "Logsteps",
-"page": "apps.html"
-},
-{
-"text": "logsteps.com ↗",
 "page": "apps.html"
 },
 {

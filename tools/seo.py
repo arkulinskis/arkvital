@@ -25,8 +25,9 @@ TODAY = datetime.date.today().isoformat()
 LINKEDIN = "https://www.linkedin.com/in/vitalijsarkulinskis/"
 GITHUB = "https://github.com/arkulinskis"
 # Apps left out of the public directory: Addanapp is the parent company (linked on its own), Image Enhancer is a
-# private API. Apps with "board": false in apps.json are left out too.
-SKIP_APPS = {"addanapp", "imageenhancer"}
+# private API. Apps with "board": false in apps.json are left out too. YourUpskill waits until yourupskill.com
+# answers (DNS not set up yet, 2026-12-07).
+SKIP_APPS = {"addanapp", "imageenhancer", "yourupskill"}
 # Public address when it differs from apps.json (planplate.com runs the live PlanPlate business).
 PUBLIC_URL = {"restres": "https://planplate.com"}
 GROUPS = [
