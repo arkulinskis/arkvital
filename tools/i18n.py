@@ -21,7 +21,7 @@ DIR = HERE / "tools" / "i18n"
 SITE = "https://arkvital.com"
 LANGS = {"en": ("English", "EN", "en_CA"), "fr": ("Français", "FR", "fr_CA"), "es": ("Español", "ES", "es_ES"),
          "ru": ("Русский", "RU", "ru_RU"), "lv": ("Latviešu", "LV", "lv_LV")}
-PAGES = ["index.html", "services.html", "projects.html", "apps.html", "blogs.html", "blog_1.html", "blog_2.html",
+PAGES = ["index.html", "work.html", "consulting.html", "apps.html", "blogs.html", "blog_1.html", "blog_2.html",
          "blog_3.html", "privacy.html", "404.html"]
 ATTRS = ("alt", "aria-label", "title", "placeholder")
 META_NAMES = ("description", "og:title", "og:description", "twitter:title", "twitter:description")

@@ -2,9 +2,9 @@
 
     python tools/seo.py
 
-Writes robots.txt, sitemap.xml, llms.txt and apps.html (the "All apps" directory) at the site root, adds share tags
+Writes robots.txt, sitemap.xml, llms.txt and apps.html (the "Lab" page, all apps with a Featured row) at the site root, adds share tags
 (Open Graph + Twitter card) to pages that don't have them yet, Person / Organization structured data on the home page,
-and an "All apps" link in every footer and on Selected work. The app list comes from APP_MAKER/apps.json (live
+and rewrites the home page JSON-LD. The app list comes from APP_MAKER/apps.json (live
 address) and APP_MAKER/seo/apps/<key>.json (description, category).
 
 Why: every app links back to arkvital.com and names "Arkvital" as its publisher. The directory links back to each app
@@ -30,6 +30,9 @@ GITHUB = "https://github.com/arkulinskis"
 SKIP_APPS = {"addanapp", "imageenhancer", "yourupskill"}
 # Public address when it differs from apps.json (planplate.com runs the live PlanPlate business).
 PUBLIC_URL = {"restres": "https://planplate.com"}
+# Lab page: the products most relevant to product work, shown first (2026-12-07). They are left out of the groups below.
+# Agent Studio (pitchrxchainge) waits until pitch-for-rxchainge.anvil.app answers again (404 on 2026-12-07); add it back after "autoagile".
+FEATURED = ["clearstone", "robointern", "sheetsmith", "autoagile", "restres", "vitalrpa"]
 GROUPS = [
     ("Run a business", ["BusinessApplication", "FinanceApplication", "ShoppingApplication", "DeveloperApplication"]),
     ("Learn something", ["EducationalApplication", "ReferenceApplication"]),
@@ -38,7 +41,7 @@ GROUPS = [
     ("Games and fun", ["GameApplication", "EntertainmentApplication"]),
     ("Handy tools", ["UtilitiesApplication", None]),
 ]
-PAGES = ["index.html", "services.html", "projects.html", "apps.html", "blogs.html", "blog_1.html", "blog_2.html", "blog_3.html", "privacy.html"]
+PAGES = ["index.html", "work.html", "consulting.html", "apps.html", "blogs.html", "blog_1.html", "blog_2.html", "blog_3.html", "privacy.html"]
 AI_BOTS = ["GPTBot", "OAI-SearchBot", "ChatGPT-User", "ClaudeBot", "Claude-SearchBot", "Claude-User", "PerplexityBot",
            "Perplexity-User", "Google-Extended", "Applebot-Extended", "Amazonbot", "meta-externalagent", "DuckAssistBot",
            "MistralAI-User", "CCBot"]
@@ -198,9 +201,9 @@ def person_ld(text):
         {"@type": "Person", "@id": SITE + "/#person", "name": "Vitalijs Arkulinskis", "alternateName": ["Arkvital", "Виталий Аркулинский", "Vitālijs Arkulinskis"],
          "url": SITE + "/", "image": SITE + "/assets/img/og.jpg", "description": desc,
          "worksFor": {"@id": SITE + "/#org"}, "sameAs": [LINKEDIN, GITHUB],
-         "jobTitle": "Project and people leader; mechanical and software engineer",
-         "knowsAbout": ["Product management", "Leadership coaching", "Change management", "Internal tools",
-                        "Data analytics", "Automation", "Software engineering"],
+         "jobTitle": "Technical Product Manager",
+         "knowsAbout": ["Product management", "SaaS", "Data platforms", "Data analytics", "Machine learning",
+                        "AI products", "APIs", "Python", "SQL", "Agile delivery", "Process automation"],
          "address": {"@type": "PostalAddress", "addressLocality": "Montreal", "addressRegion": "QC", "addressCountry": "CA"}},
         ORG,
         {"@type": "WebSite", "@id": SITE + "/#site", "url": SITE + "/", "name": "Arkvital", "inLanguage": LANGS,
@@ -257,15 +260,16 @@ def home_picks(text, apps):
 def apps_page(apps):
     """apps.html: every live app grouped by kind, with links back and SoftwareApplication data tied to Arkvital."""
     e = lambda x: html.escape(x, quote=True)
-    shell = read("projects.html")
+    shell = read("work.html")
     header = shell[shell.index("<body"):shell.index('<main id="main">')]
-    header = header.replace('class="page-projects"', 'class="page-projects page-apps"')
-    header = header.replace(' aria-current="page" href="projects.html"', ' href="projects.html"')
+    header = header.replace('class="page-projects page-work"', 'class="page-projects page-apps"')
+    header = header.replace(' aria-current="page" href="work.html"', ' href="work.html"')
+    header = header.replace('<a href="apps.html">Lab</a>', '<a aria-current="page" href="apps.html">Lab</a>')
     footer = shell[shell.index("</main>") + len("</main>"):]
     head = shell[:shell.index("<body")]
-    title = "All apps by Arkvital — Vitalijs Arkulinskis"
-    desc = ("%d web apps made by Vitalijs Arkulinskis (Arkvital, Montreal): business tools, learning apps, "
-            "music and video studios, games and everyday helpers." % len(apps))
+    title = "Lab — Vitalijs Arkulinskis"
+    desc = ("Lab: %d side products Vitalijs Arkulinskis built to test ideas and learn new technology, from compliance "
+            "checklists and ML assistants to learning apps and games." % len(apps))
     head = re.sub(r'<meta name="description" content="[^"]*">', lambda m: '<meta name="description" content="%s">' % e(desc), head)
     head = re.sub(r"<title>.*?</title>", lambda m: "<title>%s</title>" % e(title), head)
     head = re.sub(r'<link rel="canonical".*?<meta name="twitter:card"[^>]*>', "", head, flags=re.S)
@@ -276,15 +280,18 @@ def apps_page(apps):
     head = head.replace('<link rel="icon"', tags + '<link rel="icon"', 1)
     head = re.sub(r'\s*<script type="application/ld\+json">.*?</script>', "", head, flags=re.S)
 
-    by_group, seen = [], set()
+    feat = [a for k in FEATURED for a in apps if a["key"] == k]
+    by_group, seen = [], set(a["key"] for a in feat)
     for label, cats in GROUPS:
-        items = [a for a in apps if a["category"] in cats]
+        items = [a for a in apps if a["category"] in cats and a["key"] not in seen]
         seen.update(a["key"] for a in items)
         by_group.append((label, items))
     rest = [a for a in apps if a["key"] not in seen]
     if rest:
         by_group[-1] = (by_group[-1][0], by_group[-1][1] + rest)
     by_group = [(l, i) for l, i in by_group if i]
+    if feat:
+        by_group.insert(0, ("Featured", feat))
 
     parts = []
     for label, items in by_group:
@@ -303,14 +310,15 @@ def apps_page(apps):
     main = ('<main id="main">\n'
             '  <section class="page-hero page-hero-projects photo-band"><figure class="band-media projects-hero-media" data-parallax="band" aria-hidden="true">'
             '<img src="assets/img/sofa.webp" alt="" fetchpriority="high"></figure><div class="wrap narrow"><nav class="breadcrumbs" aria-label="Breadcrumb"><a href="index.html">Home</a>'
-            '<span aria-hidden="true">/</span><a href="projects.html">Selected work</a><span aria-hidden="true">/</span><span aria-current="page">All apps</span></nav>'
-            '<p class="kicker">All apps · Arkvital</p><h1>Every app I’ve built and published.</h1>'
-            '<p class="lead">%d live web apps, made by Arkvital in Montreal. They all run in the browser, with nothing to install. Open any of them to try it.</p>'
+            '<span aria-hidden="true">/</span><span aria-current="page">Lab</span></nav>'
+            '<p class="kicker">Side products</p><h1>Lab</h1>'
+            '<p class="lead">Side products I build to test ideas and learn new technology. My professional work is on the <a href="work.html">Work page</a>.</p>'
+            '<p class="lab-count">%d live web apps. They all run in the browser, with nothing to install.</p>'
             '<nav class="app-jump" aria-label="App groups">%s</nav></div></section>\n'
             '  <section class="section section-tint apps-section"><div class="wrap">%s</div></section>\n'
-            '  <section class="section"><div class="wrap split-callout"><div><p class="kicker">Want one of these for your team?</p><h2>Let’s talk about what you need.</h2></div>'
-            '<div><p>Most of these started as one person’s problem. If you have a process that breaks down, or an idea you keep coming back to, tell me about it.</p>'
-            '<a class="btn btn-primary" href="https://tidycal.com/arkvital" target="_blank" rel="noopener">Talk with me ↗</a></div></div></section>\n'
+            '  <section class="section"><div class="wrap split-callout"><div><p class="kicker">Looking for my product work?</p><h2>Case studies are on the Work page.</h2></div>'
+            '<div><p>An $8M analytics platform, a B2B documentation SaaS, AI use cases, my own SaaS products and mapping software.</p>'
+            '<a class="btn btn-primary" href="work.html">View my work →</a></div></div></section>\n'
             '</main>' % (len(apps), jump, "\n".join(parts)))
 
     ld = {"@context": "https://schema.org", "@graph": [
@@ -318,9 +326,8 @@ def apps_page(apps):
          "isPartOf": {"@id": SITE + "/#site"}, "about": {"@id": SITE + "/#org"}, "mainEntity": {"@id": SITE + "/apps.html#list"},
          "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [
              {"@type": "ListItem", "position": 1, "name": "Home", "item": SITE + "/"},
-             {"@type": "ListItem", "position": 2, "name": "Selected work", "item": SITE + "/projects.html"},
-             {"@type": "ListItem", "position": 3, "name": "All apps", "item": SITE + "/apps.html"}]}},
-        {"@type": "ItemList", "@id": SITE + "/apps.html#list", "name": "Apps by Arkvital", "numberOfItems": len(apps),
+             {"@type": "ListItem", "position": 2, "name": "Lab", "item": SITE + "/apps.html"}]}},
+        {"@type": "ItemList", "@id": SITE + "/apps.html#list", "name": "Lab: apps by Vitalijs Arkulinskis", "numberOfItems": len(apps),
          "itemListElement": [{"@type": "ListItem", "position": i + 1, "item": {
              "@type": "SoftwareApplication", "@id": a["url"] + "#app", "name": a["name"], "url": a["url"], "description": a["description"],
              "applicationCategory": a["category"] or "UtilitiesApplication", "operatingSystem": "Web browser",
@@ -363,11 +370,11 @@ if __name__ == "__main__":
     write("apps.html", apps_page(app_rows))
     for p in PAGES + ["404.html"]:
         t = read(p)
-        t2 = links(p, t, len(app_rows))
+        t2 = t
         if p in PAGES and p != "apps.html":
             t2 = share_tags(p, t2)
         if p == "index.html":
-            t2 = person_ld(home_picks(t2, app_rows))
+            t2 = person_ld(home_picks(t2, app_rows) if HOME_START in t2 else t2)
         if t2 != t:
             write(p, t2)
     write("robots.txt", robots())

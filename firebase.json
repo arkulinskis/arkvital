@@ -53,7 +53,47 @@
       },
       {
         "source": "/page5.html",
-        "destination": "/services.html",
+        "destination": "/consulting.html",
+        "type": 301
+      },
+      {
+        "source": "/services.html",
+        "destination": "/consulting.html",
+        "type": 301
+      },
+      {
+        "source": "/projects.html",
+        "destination": "/work.html",
+        "type": 301
+      },
+      {
+        "source": "/:lang/services.html",
+        "destination": "/:lang/consulting.html",
+        "type": 301
+      },
+      {
+        "source": "/:lang/projects.html",
+        "destination": "/:lang/work.html",
+        "type": 301
+      },
+      {
+        "source": "/work",
+        "destination": "/work.html",
+        "type": 301
+      },
+      {
+        "source": "/consulting",
+        "destination": "/consulting.html",
+        "type": 301
+      },
+      {
+        "source": "/lab",
+        "destination": "/apps.html",
+        "type": 301
+      },
+      {
+        "source": "/lab.html",
+        "destination": "/apps.html",
         "type": 301
       }
     ],
