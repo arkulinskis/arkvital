@@ -44,21 +44,21 @@ The same list as a web page: https://arkvital.com/apps.html
 - [Add a Robot](https://addarobot.com/): Build a camera robot on wheels with a Raspberry Pi, an Arduino or an old phone, install it with one command, and drive it live from any browser over WebRTC.
 - [Adorable Science](https://adorablescience.com/): Fuzzy-hearted, well-sourced science news written by the community. Anyone can write an article; Lab Directors review every one before it is published.
 - [Agent Studio](https://pitch-for-rxchainge.anvil.app/): Build a talking, bilingual agent from one expert's notes. Every answer is drafted from their sources and approved by them before it goes live.
-- [AI Expert](https://aiexpert.anvil.app/): Free AI engineering training and certificates: RAG, agents, evals, security, LLMOps, fine-tuning and AI product systems, with drills, labs and incident files.
+- [AI Expert](https://aiexpert.yourupskill.com/): Free AI engineering training and certificates: RAG, agents, evals, security, LLMOps, fine-tuning and AI product systems, with drills, labs and incident files.
 - [ArviStay](https://arvistay.com/): Make a beautiful Art Nouveau website for your hotel: rooms, videos, 360-degree tours, a 3D neighbourhood map and an hour-by-hour stay plan for every kind of guest.
 - [AutoAgile](https://autoagile.anvil.app/): Kanban, sprints and roadmaps for crews of humans and AI developers. Complexity-gate estimates, an agent API, and levels that unlock as your crew matures.
 - [Better Than Marketplace](https://bettermart.anvil.app/): Sell the stuff you don't need in seconds: snap a photo with your phone, give it a name, done. No categories, no forms, no fees. Browse what neighbours sell nearby.
 - [Brain Mechanic](https://brain-mechanic.anvil.app/): A repair manual for the mind: look up ADHD, anxiety, narcissism and upbringing patterns, run free self-checks and find tools. Not medical advice.
 - [Business Buddy](https://business-buddy.anvil.app/): How to open a small business in Montréal, step by step: barber shop, bakery, café, cleaning, trades and more. Permits, taxes, costs and a personal launch plan.
 - [Busy Bun](https://busybun.com/): Play a little bao bun on a culinary journey: run errands for the neighbours, fill your bun, smash pest nests and reach the steamer across 16 worlds and 118 levels.
-- [C-Suite Coach](https://csuite-coach.anvil.app/): Executive training for the C-suite: real business cases, boardroom challenges and spaced-repetition drills. Earn C-Suite Coach Institute certificates.
-- [CAF Guide](https://caf-guide.anvil.app/): An unofficial study app for the Canadian Armed Forces: active-recall flashcards on ranks, structure, training, history and acronyms, with a daily review.
+- [C-Suite Coach](https://csuitecoach.yourupskill.com/): Executive training for the C-suite: real business cases, boardroom challenges and spaced-repetition drills. Earn C-Suite Coach Institute certificates.
+- [CAF Guide](https://cafguide.yourupskill.com/): An unofficial study app for the Canadian Armed Forces: active-recall flashcards on ranks, structure, training, history and acronyms, with a daily review.
 - [Campfire](https://campfire.anvil.app/): A campfire simulated live: fluid-simulated flames, crackles made by chance, logs that char and fall in. Three campsites, a sleep timer, no sign-up.
 - [CarChoice](https://carchoice.anvil.app/): Filter 268 car models by price, power, range, cargo, seats, towing and features, shortlist five, search the marketplaces and spot the listing that's priced well.
 - [City Fun Time](https://city-fun-time.anvil.app/): Your real neighbourhood, rebuilt in 3D from the map. Run errands, make friends, fall in love, open businesses and take over the blocks. 150+ missions at real places.
 - [CityCrossers](https://citycrossers.com/): The walking club for people who would rather stroll 20 km than sprint 5: join group walks, plan routes with café stops, meet new people and earn points and perks.
-- [Clearstone](https://clearstone.anvil.app/): Answer eight questions to see which compliance frameworks your app needs (SOC 2, ISO 27001, HIPAA, Law 25, medical device rules), then work one plan.
-- [Dealcraft](https://dealcraft.anvil.app/): Free business development course with certificates: prospecting, discovery, proposals, negotiation, contracts, partnerships, market expansion and forecasting.
+- [Clearstone](https://appclearstone.com/): Answer eight questions to see which compliance frameworks your app needs (SOC 2, ISO 27001, HIPAA, Law 25, medical device rules), then work one plan.
+- [Dealcraft](https://dealcraft.yourupskill.com/): Free business development course with certificates: prospecting, discovery, proposals, negotiation, contracts, partnerships, market expansion and forecasting.
 - [Doremi Road](https://doremiroad.com/): A piano-learning game: play notes, chords and progressions on a MIDI keyboard, computer keys or touch screen, train your ear and conquer the Realm of Harmony.
 - [Faves Buddy](https://faves-buddy.anvil.app/): Tame your open tabs, map pins, screenshots and ideas. Faves Buddy sorts them for you without AI, shows what's near you and finds more you will love.
 - [Fillfox](https://fillfox.anvil.app/): A free form builder: write a form like a document, share a link, see every answer and where people stopped. Logic, quizzes and signatures included.
@@ -74,12 +74,12 @@ The same list as a web page: https://arkvital.com/apps.html
 - [Logsteps](https://logsteps.com/): Walk a room with your phone and get a 3D model you can replay, measure, pin notes on, share with a link and edit on your computer.
 - [Mafia Camp](https://mafia-camp-game.anvil.app/): A video party game for 3 to 10 friends: everyone joins one video call in the browser, gets a secret role and plays Mafia (Werewolf) at Camp Moonlake. No accounts.
 - [Make Your Own Clothes](https://make-my-clothes.anvil.app/): Draft made-to-measure sewing patterns, redraw them, sew them in 3D on a mannequin with your measurements, and follow a step-by-step making book.
-- [Marguru](https://marguru.anvil.app/): Describe your business and get copy-ready AI prompts for ads, Google Maps, SEO, content and reporting, in the order an ad agency would do the work.
-- [Master Investor](https://master-investor.anvil.app/): Free investing lessons from beginner to quant: valuing companies, DCF, data sources, risk, trading and backtesting, with reveal-the-answer cards and calculators.
+- [Marguru](https://marguru.yourupskill.com/): Describe your business and get copy-ready AI prompts for ads, Google Maps, SEO, content and reporting, in the order an ad agency would do the work.
+- [Master Investor](https://masterinvestor.yourupskill.com/): Free investing lessons from beginner to quant: valuing companies, DCF, data sources, risk, trading and backtesting, with reveal-the-answer cards and calculators.
 - [MonShop](https://monshop.ca/): See what independent shops, cafés and restaurants near you have today, from real shelf photos and specials, and get 5% off where you are a regular.
 - [MrBigStage](https://mrbigstage.anvil.app/): Step onto a big stage in VR, give your talk to a 3D audience and get coached on your voice: pace, pauses, fillers, pitch, volume and eye contact.
 - [OScreenplay](https://oscreenplay.com/): Write the screenplay you keep putting off: story sparks you can remix, characters that react like people, two timelines, structure guides and a proper script editor.
-- [Osinty](https://osinty.anvil.app/): Learn open-source intelligence (OSINT) the way private investigators use it: 42 lessons, realistic fictional case files, a field kit of tools and your own casebook.
+- [Osinty](https://osinty.yourupskill.com/): Learn open-source intelligence (OSINT) the way private investigators use it: 42 lessons, realistic fictional case files, a field kit of tools and your own casebook.
 - [Parapeet](https://parapeet.com/): Learn everyday French, Spanish and Italian phrases in ten moods: to your boss, a client, a sad friend, your lover. Swipe, play short lessons, keep your streak.
 - [PerfectCast](https://perfectcast.anvil.app/): Fan-cast the newest romantasy books: every character, your dream celebrity collage, and what the whole fandom picks. Swoon over and comment on other readers' casts.
 - [PhotoHunt](https://photohunt.anvil.app/): Make a photo scavenger hunt in five minutes: snap things at home, kids scan a QR code and race to find and photograph them.
@@ -87,12 +87,12 @@ The same list as a web page: https://arkvital.com/apps.html
 - [PlanPlate](https://planplate.com/): Run bookings for all your restaurants: opening hours, a drag-and-drop floor plan, automatic approvals, menus, specials, events and a booking form for your website.
 - [PoundFighter](https://poundfighter.com/): Micro workouts for your workday, turned into a monster-collecting game: do reps in bed, at your desk or standing, count them by voice, and capture 36 monsters.
 - [Prepsto](https://prepsto.com/): A feedback panel you drop on any site with one link. Collect, triage and turn customer feedback into user stories, and let people track what happens to their idea.
-- [Product Expert](https://productexpert.anvil.app/): Free director of product training and certificates: strategy, experiments, metrics, pricing, the P&L, org design, executive influence and AI products.
-- [QA Mastery](https://qa-mastery.anvil.app/): Free QA training with certificates: test automation, flaky tests, AI-assisted testing, LLM evals and red teaming, security, accessibility and QA leadership.
+- [Product Expert](https://productexpert.yourupskill.com/): Free director of product training and certificates: strategy, experiments, metrics, pricing, the P&L, org design, executive influence and AI products.
+- [QA Mastery](https://qamastery.yourupskill.com/): Free QA training with certificates: test automation, flaky tests, AI-assisted testing, LLM evals and red teaming, security, accessibility and QA leadership.
 - [QuickyBricks](https://quickybricks.com/): Roll, doodle and hatch a giggly family of squishy 3D cubes. Hold hands with other players' cubes to make cube babies. A silly browser game to play with a grown-up.
 - [Reelstuber](https://reelstuber.anvil.app/): Drop in a long video: Reelstuber finds the best moments, reframes them to 9:16, adds word-by-word captions and exports MP4 reels. Nothing is uploaded.
 - [RoboIntern](https://robointern.com/): Describe your data as a list of columns; RoboIntern ranks the right machine-learning models, explains the maths, and writes the Python to train and predict.
-- [Sales Objections Trainer](https://salesobjections.anvil.app/): 1,000 voiced B2B sales objections with model answers. Hear the buyer, record your answer, hear what works for that medium.
+- [Sales Objections Trainer](https://salesobjections.yourupskill.com/): 1,000 voiced B2B sales objections with model answers. Hear the buyer, record your answer, hear what works for that medium.
 - [Service Request](https://service-request.anvil.app/): Post a bounty and get help from a neighbour: leaves, snow, junk, moving and 40 other jobs from $20. Pay in cash or Interac e-Transfer, with a quality bonus.
 - [Sheetsmith](https://sheetsmith.anvil.app/): Upload an Excel workbook with its tables, formulas, rules and VBA macros and get a web app plus a small Python server that runs on your local network.
 - [Snackpuncher](https://snackpuncher.anvil.app/): A VR punching quest for Meta Quest and WebXR headsets: fight a horde of cartoon fast food across ten lands. Every battle is a workout. Also plays on screens.
