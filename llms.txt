@@ -45,6 +45,7 @@ The same list as a web page: https://arkvital.com/apps.html
 - [Adorable Science](https://adorablescience.com/): Fuzzy-hearted, well-sourced science news written by the community. Anyone can write an article; Lab Directors review every one before it is published.
 - [Agent Studio](https://pitch-for-rxchainge.anvil.app/): Build a talking, bilingual agent from one expert's notes. Every answer is drafted from their sources and approved by them before it goes live.
 - [AI Expert](https://aiexpert.yourupskill.com/): Free AI engineering training and certificates: RAG, agents, evals, security, LLMOps, fine-tuning and AI product systems, with drills, labs and incident files.
+- [ArviFun](https://arvifun.com/): Fifteen browser games and playful toys from one small studio: arcade, party, VR workouts, music and cartoon makers, each at its own address.
 - [ArviStay](https://arvistay.com/): Make a beautiful Art Nouveau website for your hotel: rooms, videos, 360-degree tours, a 3D neighbourhood map and an hour-by-hour stay plan for every kind of guest.
 - [AutoAgile](https://autoagile.anvil.app/): Kanban, sprints and roadmaps for crews of humans and AI developers. Complexity-gate estimates, an agent API, and levels that unlock as your crew matures.
 - [Better Than Marketplace](https://bettermart.anvil.app/): Sell the stuff you don't need in seconds: snap a photo with your phone, give it a name, done. No categories, no forms, no fees. Browse what neighbours sell nearby.
@@ -53,9 +54,9 @@ The same list as a web page: https://arkvital.com/apps.html
 - [Busy Bun](https://busybun.com/): Play a little bao bun on a culinary journey: run errands for the neighbours, fill your bun, smash pest nests and reach the steamer across 16 worlds and 118 levels.
 - [C-Suite Coach](https://csuitecoach.yourupskill.com/): Executive training for the C-suite: real business cases, boardroom challenges and spaced-repetition drills. Earn C-Suite Coach Institute certificates.
 - [CAF Guide](https://cafguide.yourupskill.com/): An unofficial study app for the Canadian Armed Forces: active-recall flashcards on ranks, structure, training, history and acronyms, with a daily review.
-- [Campfire](https://campfire.anvil.app/): A campfire simulated live: fluid-simulated flames, crackles made by chance, logs that char and fall in. Three campsites, a sleep timer, no sign-up.
+- [Campfire](https://campfire.arvifun.com/): A campfire simulated live: fluid-simulated flames, crackles made by chance, logs that char and fall in. Three campsites, a sleep timer, no sign-up.
 - [CarChoice](https://carchoice.anvil.app/): Filter 268 car models by price, power, range, cargo, seats, towing and features, shortlist five, search the marketplaces and spot the listing that's priced well.
-- [City Fun Time](https://city-fun-time.anvil.app/): Your real neighbourhood, rebuilt in 3D from the map. Run errands, make friends, fall in love, open businesses and take over the blocks. 150+ missions at real places.
+- [City Fun Time](https://cityfuntime.arvifun.com/): Your real neighbourhood, rebuilt in 3D from the map. Run errands, make friends, fall in love, open businesses and take over the blocks. 150+ missions at real places.
 - [CityCrossers](https://citycrossers.com/): The walking club for people who would rather stroll 20 km than sprint 5: join group walks, plan routes with café stops, meet new people and earn points and perks.
 - [Clearstone](https://appclearstone.com/): Answer eight questions to see which compliance frameworks your app needs (SOC 2, ISO 27001, HIPAA, Law 25, medical device rules), then work one plan.
 - [Dealcraft](https://dealcraft.yourupskill.com/): Free business development course with certificates: prospecting, discovery, proposals, negotiation, contracts, partnerships, market expansion and forecasting.
@@ -67,12 +68,12 @@ The same list as a web page: https://arkvital.com/apps.html
 - [Health Booker](https://health-booker.anvil.app/): Find and book yoga classes across Montréal studios with one account. Studios get scheduling, passes, teacher subs and pay, with no commission and no contract.
 - [Hookline](https://hookline.anvil.app/): A free LinkedIn writing studio: hooks that survive the see-more fold, posts in your own voice, a calm calendar and honest analytics. Optional AI.
 - [HR Platform](https://hr-platform.anvil.app/): Employee records, org chart, time off, hiring with a careers page, onboarding, reviews, eNPS and HR reports in one private workspace for small companies.
-- [Humbeat](https://humbeat.anvil.app/): Make any song in your browser: pick a style from hopecore to heavy metal, record your voice with auto-tune, and hum a melody that becomes any instrument.
-- [ImgNovella](https://imgnovella.anvil.app/): Make visual novels in your browser: scenes, characters, branching choices and multiple endings. Share a link or export a playable HTML game to sell. No scripting.
+- [Humbeat](https://humbeat.arvifun.com/): Make any song in your browser: pick a style from hopecore to heavy metal, record your voice with auto-tune, and hum a melody that becomes any instrument.
+- [ImgNovella](https://imgnovella.arvifun.com/): Make visual novels in your browser: scenes, characters, branching choices and multiple endings. Share a link or export a playable HTML game to sell. No scripting.
 - [Jev Buddy](https://jevbuddy.yourupskill.com/): The friendly developer guide to Jev, the AI decision model: choice, noul and score explained with code, business examples, a playground and a cost calculator.
 - [Little Hero App](https://littleheroapp.com/): Design a cartoon look-alike of your child, then read, colour, paint or print fairy tales starring them, or write your own. Nineteen stories for ages 3 to 6.
 - [Logsteps](https://logsteps.com/): Walk a room with your phone and get a 3D model you can replay, measure, pin notes on, share with a link and edit on your computer.
-- [Mafia Camp](https://mafia-camp-game.anvil.app/): A video party game for 3 to 10 friends: everyone joins one video call in the browser, gets a secret role and plays Mafia (Werewolf) at Camp Moonlake. No accounts.
+- [Mafia Camp](https://mafiacamp.arvifun.com/): A video party game for 3 to 10 friends: everyone joins one video call in the browser, gets a secret role and plays Mafia (Werewolf) at Camp Moonlake. No accounts.
 - [Make Your Own Clothes](https://make-my-clothes.anvil.app/): Draft made-to-measure sewing patterns, redraw them, sew them in 3D on a mannequin with your measurements, and follow a step-by-step making book.
 - [Marguru](https://marguru.yourupskill.com/): Describe your business and get copy-ready AI prompts for ads, Google Maps, SEO, content and reporting, in the order an ad agency would do the work.
 - [Master Investor](https://masterinvestor.yourupskill.com/): Free investing lessons from beginner to quant: valuing companies, DCF, data sources, risk, trading and backtesting, with reveal-the-answer cards and calculators.
@@ -82,7 +83,7 @@ The same list as a web page: https://arkvital.com/apps.html
 - [Osinty](https://osinty.yourupskill.com/): Learn open-source intelligence (OSINT) the way private investigators use it: 42 lessons, realistic fictional case files, a field kit of tools and your own casebook.
 - [Parapeet](https://parapeet.com/): Learn everyday French, Spanish and Italian phrases in ten moods: to your boss, a client, a sad friend, your lover. Swipe, play short lessons, keep your streak.
 - [PerfectCast](https://perfectcast.anvil.app/): Fan-cast the newest romantasy books: every character, your dream celebrity collage, and what the whole fandom picks. Swoon over and comment on other readers' casts.
-- [PhotoHunt](https://photohunt.anvil.app/): Make a photo scavenger hunt in five minutes: snap things at home, kids scan a QR code and race to find and photograph them.
+- [PhotoHunt](https://photohunt.arvifun.com/): Make a photo scavenger hunt in five minutes: snap things at home, kids scan a QR code and race to find and photograph them.
 - [Plan Friday](https://planfriday.com/): Plan a last-minute weekend dinner party on Friday: send one link, guests pick the day and say what they're bringing, and you lock in the best day. No guest accounts.
 - [PlanPlate](https://planplate.com/): Run bookings for all your restaurants: opening hours, a drag-and-drop floor plan, automatic approvals, menus, specials, events and a booking form for your website.
 - [PoundFighter](https://poundfighter.com/): Micro workouts for your workday, turned into a monster-collecting game: do reps in bed, at your desk or standing, count them by voice, and capture 36 monsters.
@@ -95,15 +96,15 @@ The same list as a web page: https://arkvital.com/apps.html
 - [Sales Objections Trainer](https://salesobjections.yourupskill.com/): 1,000 voiced B2B sales objections with model answers. Hear the buyer, record your answer, hear what works for that medium.
 - [Service Request](https://service-request.anvil.app/): Post a bounty and get help from a neighbour: leaves, snow, junk, moving and 40 other jobs from $20. Pay in cash or Interac e-Transfer, with a quality bonus.
 - [Sheetsmith](https://sheetsmith.anvil.app/): Upload an Excel workbook with its tables, formulas, rules and VBA macros and get a web app plus a small Python server that runs on your local network.
-- [Snackpuncher](https://snackpuncher.anvil.app/): A VR punching quest for Meta Quest and WebXR headsets: fight a horde of cartoon fast food across ten lands. Every battle is a workout. Also plays on screens.
+- [Snackpuncher](https://snackpuncher.arvifun.com/): A VR punching quest for Meta Quest and WebXR headsets: fight a horde of cartoon fast food across ten lands. Every battle is a workout. Also plays on screens.
 - [Spoken Miles](https://spokenmiles.com/): 45-minute hands-free audio lessons for the car: hear English, say it in Spanish, French or Italian. Lifetime access, works offline. Lesson 1 free.
 - [Subsudo](https://subsudo.com/): Virtual fight club: record a shadow-boxing round with your phone or laptop camera, send it as a challenge, and climb the global and city rankings.
-- [Tai Chi Please](https://tai-chi-please.anvil.app/): Gentle morning tai chi in a bamboo forest: guided sessions with a 3D teacher, qigong, lymph self-massage and the 24-step form. Start without signing up.
+- [Tai Chi Please](https://taichiplease.arvifun.com/): Gentle morning tai chi in a bamboo forest: guided sessions with a 3D teacher, qigong, lymph self-massage and the 24-step form. Start without signing up.
 - [ToonyLoony](https://toonyloony.com/): Build cartoon characters, animate them with joints and sticks, then hold and drag them to record them moving in your own cartoon movie, with voices and music.
 - [Topameal](https://topameal.com/): Dinner, decided. Topameal picks quick one-pan toppers for the rice, pasta and potatoes you already have, and writes your shopping list for the week.
 - [VideoBlog Buddy](https://videoblog-buddy.anvil.app/): Record your screen and camera, edit, and publish YouTube videos, Shorts and Reels about the apps you build. All in the browser; recordings never leave your computer.
 - [VitalRPA](https://vitalrpa.com/): Website robots for busy teams: uptime checks every hour, SSL and domain expiry watch, a visitor beacon under 1 KB, and playbooks that act when something breaks.
-- [VRtoToon](https://vrtotoon.anvil.app/): Make 3D cartoons in your browser: perform every character yourself in a VR headset or with the mouse, direct on your computer, export video or Blender files.
+- [VRtoToon](https://vrtotoon.arvifun.com/): Make 3D cartoons in your browser: perform every character yourself in a VR headset or with the mouse, direct on your computer, export video or Blender files.
 - [WallTracer](https://walltracer.anvil.app/): Pin a picture to your real wall with your Quest headset, put the controllers down and trace it with a pencil. Hide it with one button to check your lines.
 - [Yabanana](https://yabanana.com/): Write bars, poems and hooks over 12 beats built from song and poetry theory. Rhymes, similes and metaphors on tap; share your lyrics, get reviews and upvotes.
 
