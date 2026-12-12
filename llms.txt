@@ -65,6 +65,7 @@ The same list as a web page: https://arkvital.com/apps.html
 - [Fillfox](https://fillfox.anvil.app/): A free form builder: write a form like a document, share a link, see every answer and where people stopped. Logic, quizzes and signatures included.
 - [Fun To Plan](https://funtoplan.com/): A shared family board for 2 to 4 people: chores, events and wish lists, family chat, recurring tasks that take turns, and brownie points for getting things done.
 - [Good Landlord](https://good-landlord.anvil.app/): Track rent, expenses, mortgage and long-term profit for your rentals, and give tenants a private, tamper-evident record of messages and repairs.
+- [HappenTown](https://happentown.anvil.app/): HappenTown reads Montréal and Riga council minutes, permits and zoning changes and tells you when one reaches your street, restaurant or hotel.
 - [Health Booker](https://health-booker.anvil.app/): Find and book yoga classes across Montréal studios with one account. Studios get scheduling, passes, teacher subs and pay, with no commission and no contract.
 - [Hookline](https://hookline.anvil.app/): A free LinkedIn writing studio: hooks that survive the see-more fold, posts in your own voice, a calm calendar and honest analytics. Optional AI.
 - [HR Platform](https://hr-platform.anvil.app/): Employee records, org chart, time off, hiring with a careers page, onboarding, reviews, eNPS and HR reports in one private workspace for small companies.
@@ -87,6 +88,7 @@ The same list as a web page: https://arkvital.com/apps.html
 - [Plan Friday](https://planfriday.com/): Plan a last-minute weekend dinner party on Friday: send one link, guests pick the day and say what they're bringing, and you lock in the best day. No guest accounts.
 - [PlanPlate](https://planplate.com/): Run bookings for all your restaurants: opening hours, a drag-and-drop floor plan, automatic approvals, menus, specials, events and a booking form for your website.
 - [PoundFighter](https://poundfighter.com/): Micro workouts for your workday, turned into a monster-collecting game: do reps in bed, at your desk or standing, count them by voice, and capture 36 monsters.
+- [PowerPipes](https://powerpipes.anvil.app/): Free singing game: sing into your microphone, hit the notes and earn stars on a 40-stop road trip across America. Nothing is recorded.
 - [Prepsto](https://prepsto.com/): A feedback panel you drop on any site with one link. Collect, triage and turn customer feedback into user stories, and let people track what happens to their idea.
 - [Product Expert](https://productexpert.yourupskill.com/): Free director of product training and certificates: strategy, experiments, metrics, pricing, the P&L, org design, executive influence and AI products.
 - [QA Mastery](https://qamastery.yourupskill.com/): Free QA training with certificates: test automation, flaky tests, AI-assisted testing, LLM evals and red teaming, security, accessibility and QA leadership.
