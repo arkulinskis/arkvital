@@ -89,7 +89,7 @@ The same list as a web page: https://arkvital.com/apps.html
 - [Plan Friday](https://planfriday.com/): Plan a last-minute weekend dinner party on Friday: send one link, guests pick the day and say what they're bringing, and you lock in the best day. No guest accounts.
 - [PlanPlate](https://planplate.com/): Run bookings for all your restaurants: opening hours, a drag-and-drop floor plan, automatic approvals, menus, specials, events and a booking form for your website.
 - [PoundFighter](https://poundfighter.com/): Micro workouts for your workday, turned into a monster-collecting game: do reps in bed, at your desk or standing, count them by voice, and capture 36 monsters.
-- [PowerPipes](https://powerpipes.anvil.app/): Free singing game: sing into your microphone, hit the notes and earn stars on a 40-stop road trip across America. Nothing is recorded.
+- [PowerPipes](https://powerpipes.yourupskill.com/): Free singing game: sing into your microphone, hit the notes and earn stars on a 40-stop road trip across America. Nothing is recorded.
 - [Prepsto](https://prepsto.com/): A feedback panel you drop on any site with one link. Collect, triage and turn customer feedback into user stories, and let people track what happens to their idea.
 - [Product Expert](https://productexpert.yourupskill.com/): Free director of product training and certificates: strategy, experiments, metrics, pricing, the P&L, org design, executive influence and AI products.
 - [QA Mastery](https://qamastery.yourupskill.com/): Free QA training with certificates: test automation, flaky tests, AI-assisted testing, LLM evals and red teaming, security, accessibility and QA leadership.
