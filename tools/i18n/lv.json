@@ -631,5 +631,6 @@
 "Personal project tools": "Rīki personīgiem projektiem",
 "Free market terminal with a command line: type NVDA for its chart, WEI for world markets, SPY BT to backtest a rule, PORT for portfolio risk and VaR.": "Bezmaksas tirgus terminālis ar komandrindu: ieraksti NVDA tā grafikam, WEI pasaules tirgiem, SPY BT noteikuma pārbaudei vēsturē, PORT portfeļa riskam un VaR.",
 "Certificate pending": "Sertifikāts gaidāms",
-"This new address is waiting for its security certificate. It should open within a few days.": "Šī jaunā adrese gaida drošības sertifikātu. Tai vajadzētu atvērties dažu dienu laikā."
+"This new address is waiting for its security certificate. It should open within a few days.": "Šī jaunā adrese gaida drošības sertifikātu. Tai vajadzētu atvērties dažu dienu laikā.",
+"Drag to turn it. Click a home to jump to its apps, or an app to open it.": "Velc, lai pagrieztu. Noklikšķini uz mājas, lai redzētu tās lietotnes, vai uz lietotnes, lai to atvērtu."
 }

@@ -630,5 +630,6 @@
 "Personal project tools": "Herramientas para proyectos personales",
 "Free market terminal with a command line: type NVDA for its chart, WEI for world markets, SPY BT to backtest a rule, PORT for portfolio risk and VaR.": "Terminal de mercado gratuita con línea de comandos: escribe NVDA para su gráfico, WEI para los mercados mundiales, SPY BT para probar una regla con datos históricos y PORT para el riesgo y el VaR de la cartera.",
 "Certificate pending": "Certificado pendiente",
-"This new address is waiting for its security certificate. It should open within a few days.": "Esta nueva dirección está esperando su certificado de seguridad. Debería abrir en unos días."
+"This new address is waiting for its security certificate. It should open within a few days.": "Esta nueva dirección está esperando su certificado de seguridad. Debería abrir en unos días.",
+"Drag to turn it. Click a home to jump to its apps, or an app to open it.": "Arrástralo para girarlo. Haz clic en una casa para ver sus apps, o en una app para abrirla."
 }

@@ -1032,6 +1032,18 @@
 "page": "apps.html"
 },
 {
+"text": "Drag to turn it. Click a home to jump to its apps, or an app to open it.",
+"page": "apps.html"
+},
+{
+"text": "This new address is waiting for its security certificate. It should open within a few days.",
+"page": "apps.html"
+},
+{
+"text": "Certificate pending",
+"page": "apps.html"
+},
+{
 "text": "Learn a skill",
 "page": "apps.html"
 },
@@ -1073,14 +1085,6 @@
 },
 {
 "text": "appclearstone.com ↗",
-"page": "apps.html"
-},
-{
-"text": "This new address is waiting for its security certificate. It should open within a few days.",
-"page": "apps.html"
-},
-{
-"text": "Certificate pending",
 "page": "apps.html"
 },
 {
