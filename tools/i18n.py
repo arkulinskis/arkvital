@@ -185,7 +185,8 @@ def keep(s):
 KEEP = {"Beat Saber: Faster Songs on Expert+, episode 1",  # YouTube video titles stay as published
         "Just For Laughs Gags: Priest Gets Drunk On Holy Wine, Psychic Reading In Bathroom, Cannonball Prank",
         "Vitalijs Arkulinskis", "LinkedIn ↗", "arkvital@outlook.com", "LinkedIn", "Adds Up to 180", "Addicted to Hope",
-        "English", "Français", "Русский", "Latviešu", "·"}
+        "English", "Français", "Русский", "Latviešu", "·",
+        "YourUpskill", "ArviFun", "ArviOffice", "Arkvital", "arkvital.com"}  # hub names (Lab, 2026-12-15)
 _NAMES = []
 
 

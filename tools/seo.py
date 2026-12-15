@@ -33,14 +33,11 @@ PUBLIC_URL = {"restres": "https://planplate.com"}
 # Lab page: the products most relevant to product work, shown first (2026-12-07). They are left out of the groups below.
 # Agent Studio (pitchrxchainge) waits until pitch-for-rxchainge.anvil.app answers again (404 on 2026-12-07); add it back after "autoagile".
 FEATURED = ["clearstone", "robointern", "sheetsmith", "autoagile", "restres", "vitalrpa"]
-GROUPS = [
-    ("Run a business", ["BusinessApplication", "FinanceApplication", "ShoppingApplication", "DeveloperApplication"]),
-    ("Learn something", ["EducationalApplication", "ReferenceApplication"]),
-    ("Make music, video and art", ["MultimediaApplication", "DesignApplication"]),
-    ("Health and everyday life", ["HealthApplication", "LifestyleApplication", "SportsApplication", "SocialNetworkingApplication"]),
-    ("Games and fun", ["GameApplication", "EntertainmentApplication"]),
-    ("Handy tools", ["UtilitiesApplication", None]),
-]
+# Lab groups = the four Addanapp hubs and their sections, from APP_MAKER/portfolio.json (approved 2026-12-15).
+# Apps listed there under "hidden" never appear; apps in no hub fall into the last section.
+PORTFOLIO = json.loads((MAKER / "portfolio.json").read_text(encoding="utf-8"))
+HUBS = PORTFOLIO["hubs"]
+SECTION_OF = {k: (h, sec) for h in HUBS for sec in h["sections"] for k in sec["apps"]}
 PAGES = ["index.html", "work.html", "consulting.html", "apps.html", "blogs.html", "blog_1.html", "blog_2.html", "blog_3.html", "privacy.html"]
 AI_BOTS = ["GPTBot", "OAI-SearchBot", "ChatGPT-User", "ClaudeBot", "Claude-SearchBot", "Claude-User", "PerplexityBot",
            "Perplexity-User", "Google-Extended", "Applebot-Extended", "Amazonbot", "meta-externalagent", "DuckAssistBot",
@@ -114,7 +111,7 @@ def app_list():
         return out
     for key, a in sorted(reg.items(), key=lambda kv: kv[1]["name"].lower()):
         f = MAKER / "seo" / "apps" / (key + ".json")
-        if not a.get("url") or not f.exists() or key in SKIP_APPS or a.get("board") is False:
+        if not a.get("url") or not f.exists() or key in SKIP_APPS or a.get("board") is False or key in PORTFOLIO["hidden"] or key in PORTFOLIO["hub_apps"]:
             continue
         d = json.loads(f.read_text(encoding="utf-8"))
         url = PUBLIC_URL.get(key, a["url"]).rstrip("/") + "/"
@@ -217,10 +214,9 @@ def slug(label):
 
 
 def group_of(a):
-    for label, cats in GROUPS:
-        if a["category"] in cats:
-            return label
-    return GROUPS[-1][0]
+    """'ArviFun · Games': the app's hub and section (portfolio.json)."""
+    h, sec = SECTION_OF.get(a["key"], (HUBS[-1], HUBS[-1]["sections"][-1]))
+    return "%s · %s" % (h["name"], sec["name"])
 
 
 HOME_START, HOME_END = "<!-- apps:start -->", "<!-- apps:end -->"
@@ -281,31 +277,52 @@ def apps_page(apps):
     head = re.sub(r'\s*<script type="application/ld\+json">.*?</script>', "", head, flags=re.S)
 
     feat = [a for k in FEATURED for a in apps if a["key"] == k]
-    by_group, seen = [], set(a["key"] for a in feat)
-    for label, cats in GROUPS:
-        items = [a for a in apps if a["category"] in cats and a["key"] not in seen]
-        seen.update(a["key"] for a in items)
-        by_group.append((label, items))
-    rest = [a for a in apps if a["key"] not in seen]
-    if rest:
-        by_group[-1] = (by_group[-1][0], by_group[-1][1] + rest)
-    by_group = [(l, i) for l, i in by_group if i]
-    if feat:
-        by_group.insert(0, ("Featured", feat))
+    by_key = {a["key"]: a for a in apps}
+    placed = set(SECTION_OF)
+    stray = [a for a in apps if a["key"] not in placed]  # live but not in portfolio.json yet: last section
 
-    parts = []
-    for label, items in by_group:
-        g = slug(label)
-        cards = []
+    def cards_of(items):
+        out = []
         for a in items:
             free = '<span class="app-free">Free</span>' if a["free"] else ""
             shot = ('<img class="app-shot" src="assets/img/apps/%s.webp" alt="" width="720" height="450" loading="lazy">' % e(a["key"])
                     if (HERE / "assets" / "img" / "apps" / (a["key"] + ".webp")).exists() else "")
-            cards.append('<li class="app-card">%s<div class="app-body"><h3><a href="%s" target="_blank" rel="noopener">%s</a></h3><p>%s</p>'
-                         '<span class="app-host">%s ↗</span>%s</div></li>' % (shot, e(a["url"]), e(a["name"]), e(a["description"]), e(a["host"]), free))
-        parts.append('<section class="app-group" id="%s" aria-labelledby="%s-h"><h2 id="%s-h">%s <span>%d</span></h2><ul class="app-dir">%s</ul></section>'
-                     % (g, g, g, e(label), len(items), "".join(cards)))
-    jump = "".join('<a href="#%s">%s</a>' % (slug(l), e(l)) for l, i in by_group)
+            out.append('<li class="app-card">%s<div class="app-body"><h3><a href="%s" target="_blank" rel="noopener">%s</a></h3><p>%s</p>'
+                       '<span class="app-host">%s ↗</span>%s</div></li>' % (shot, e(a["url"]), e(a["name"]), e(a["description"]), e(a["host"]), free))
+        return "".join(out)
+
+    parts, hubs_in = [], []
+    if feat:
+        parts.append('<section class="app-group" id="featured" aria-labelledby="featured-h"><h2 id="featured-h">Featured <span>%d</span></h2>'
+                     '<ul class="app-dir">%s</ul></section>' % (len(feat), cards_of(feat)))
+    for hi, h in enumerate(HUBS):
+        secs = []
+        for si, sec in enumerate(h["sections"]):
+            items = [by_key[k] for k in sec["apps"] if k in by_key]
+            if hi == len(HUBS) - 1 and si == len(h["sections"]) - 1:
+                items += stray
+            if items:
+                secs.append((sec, items))
+        n = sum(len(i) for _s, i in secs)
+        if not n:
+            continue
+        hubs_in.append((h, n))
+        link = ('<a href="https://%s/" target="_blank" rel="noopener">%s ↗</a>' % (e(h["domain"]), e(h["domain"]))
+                if h["key"] != "arkvital" else '<span>arkvital.com</span>')
+        body = "".join('<div class="hub-sec"><h3>%s <span>%d</span></h3><ul class="app-dir">%s</ul></div>'
+                       % (e(sec["name"]), len(items), cards_of(items)) for sec, items in secs)
+        parts.append('<section class="app-group hub-group" id="%s" aria-labelledby="%s-h"><h2 id="%s-h">%s <span>%d</span></h2>'
+                     '<p class="hub-about"><strong>%s.</strong> %s %s</p>%s</section>'
+                     % (h["key"], h["key"], h["key"], e(h["name"]), n, e(h["line"]), e(h["about"]), link, body))
+    jump = (('<a href="#featured">Featured</a>' if feat else "")
+            + "".join('<a href="#%s">%s</a>' % (h["key"], e(h["name"])) for h, n in hubs_in))
+    hub_cards = "".join('<li><a class="hub-card" href="#%s"><strong>%s</strong><span class="hub-line">%s</span>'
+                        '<span class="hub-n">%d apps</span></a></li>' % (h["key"], e(h["name"]), e(h["line"]), n) for h, n in hubs_in)
+    intro = ('<section class="section hubs-intro" aria-labelledby="hubs-h"><div class="wrap"><div class="section-head"><p class="kicker">How the Lab is organised</p>'
+             '<h2 id="hubs-h">Four homes, one maker.</h2><p class="lead">The apps grew past seventy, so each one now lives in one of four homes, '
+             'grouped by what it helps you do. Addanapp builds them all; each home has its own address.</p></div>'
+             '<ul class="hub-cards">%s</ul></div></section>\n' % hub_cards)
+    parts = "\n".join(parts)
 
     main = ('<main id="main">\n'
             '  <section class="page-hero page-hero-projects photo-band"><figure class="band-media projects-hero-media" data-parallax="band" aria-hidden="true">'
@@ -314,12 +331,12 @@ def apps_page(apps):
             '<p class="kicker">Side products</p><h1>Lab</h1>'
             '<p class="lead">Side products I build to test ideas and learn new technology. My professional work is on the <a href="work.html">Work page</a>.</p>'
             '<p class="lab-count">%d live web apps. They all run in the browser, with nothing to install.</p>'
-            '<nav class="app-jump" aria-label="App groups">%s</nav></div></section>\n'
+            '<nav class="app-jump" aria-label="App groups">%s</nav></div></section>\n  %s'
             '  <section class="section section-tint apps-section"><div class="wrap">%s</div></section>\n'
             '  <section class="section"><div class="wrap split-callout"><div><p class="kicker">Looking for my product work?</p><h2>Case studies are on the Work page.</h2></div>'
             '<div><p>An $8M analytics platform, a B2B documentation SaaS, AI use cases, my own SaaS products and mapping software.</p>'
             '<a class="btn btn-primary" href="work.html">View my work →</a></div></div></section>\n'
-            '</main>' % (len(apps), jump, "\n".join(parts)))
+            '</main>' % (len(apps), jump, intro, parts))
 
     ld = {"@context": "https://schema.org", "@graph": [
         {"@type": "CollectionPage", "@id": SITE + "/apps.html#page", "url": SITE + "/apps.html", "name": title, "description": desc,

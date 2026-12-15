@@ -972,7 +972,7 @@
 "page": "consulting.html"
 },
 {
-"text": "Lab: 65 side products Vitalijs Arkulinskis built to test ideas and learn new technology, from compliance checklists and ML assistants to learning apps and games.",
+"text": "Lab: 69 side products Vitalijs Arkulinskis built to test ideas and learn new technology, from compliance checklists and ML assistants to learning apps and games.",
 "page": "apps.html"
 },
 {
@@ -992,7 +992,7 @@
 "page": "apps.html"
 },
 {
-"text": "65 live web apps. They all run in the browser, with nothing to install.",
+"text": "69 live web apps. They all run in the browser, with nothing to install.",
 "page": "apps.html"
 },
 {
@@ -1004,27 +1004,63 @@
 "page": "apps.html"
 },
 {
+"text": "YourUpskill",
+"page": "apps.html"
+},
+{
+"text": "ArviFun",
+"page": "apps.html"
+},
+{
+"text": "ArviOffice",
+"page": "apps.html"
+},
+{
+"text": "Arkvital",
+"page": "apps.html"
+},
+{
+"text": "How the Lab is organised",
+"page": "apps.html"
+},
+{
+"text": "Four homes, one maker.",
+"page": "apps.html"
+},
+{
+"text": "The apps grew past seventy, so each one now lives in one of four homes, grouped by what it helps you do. Addanapp builds them all; each home has its own address.",
+"page": "apps.html"
+},
+{
+"text": "Learn a skill",
+"page": "apps.html"
+},
+{
+"text": "17 apps",
+"page": "apps.html"
+},
+{
+"text": "Play, make and share",
+"page": "apps.html"
+},
+{
+"text": "27 apps",
+"page": "apps.html"
+},
+{
 "text": "Run a business",
 "page": "apps.html"
 },
 {
-"text": "Learn something",
+"text": "14 apps",
 "page": "apps.html"
 },
 {
-"text": "Make music, video and art",
+"text": "Ideas being tested",
 "page": "apps.html"
 },
 {
-"text": "Health and everyday life",
-"page": "apps.html"
-},
-{
-"text": "Games and fun",
-"page": "apps.html"
-},
-{
-"text": "Handy tools",
+"text": "11 apps",
 "page": "apps.html"
 },
 {
@@ -1100,175 +1136,19 @@
 "page": "apps.html"
 },
 {
-"text": "ArviStay",
+"text": "Learn a skill.",
 "page": "apps.html"
 },
 {
-"text": "Make a beautiful Art Nouveau website for your hotel: rooms, videos, 360-degree tours, a 3D neighbourhood map and an hour-by-hour stay plan for every kind of guest.",
+"text": "Courses and practice apps for work and life: product, AI, sales, investing, languages and more.",
 "page": "apps.html"
 },
 {
-"text": "arvistay.com ↗",
+"text": "yourupskill.com ↗",
 "page": "apps.html"
 },
 {
-"text": "Better Than Marketplace",
-"page": "apps.html"
-},
-{
-"text": "Sell the stuff you don't need in seconds: snap a photo with your phone, give it a name, done. No categories, no forms, no fees. Browse what neighbours sell nearby.",
-"page": "apps.html"
-},
-{
-"text": "bettermart.anvil.app ↗",
-"page": "apps.html"
-},
-{
-"text": "Free",
-"page": "apps.html"
-},
-{
-"text": "Fillfox",
-"page": "apps.html"
-},
-{
-"text": "A free form builder: write a form like a document, share a link, see every answer and where people stopped. Logic, quizzes and signatures included.",
-"page": "apps.html"
-},
-{
-"text": "fillfox.anvil.app ↗",
-"page": "apps.html"
-},
-{
-"text": "Good Landlord",
-"page": "apps.html"
-},
-{
-"text": "Track rent, expenses, mortgage and long-term profit for your rentals, and give tenants a private, tamper-evident record of messages and repairs.",
-"page": "apps.html"
-},
-{
-"text": "good-landlord.anvil.app ↗",
-"page": "apps.html"
-},
-{
-"text": "Hookline",
-"page": "apps.html"
-},
-{
-"text": "A free LinkedIn writing studio: hooks that survive the see-more fold, posts in your own voice, a calm calendar and honest analytics. Optional AI.",
-"page": "apps.html"
-},
-{
-"text": "hookline.anvil.app ↗",
-"page": "apps.html"
-},
-{
-"text": "HR Platform",
-"page": "apps.html"
-},
-{
-"text": "Employee records, org chart, time off, hiring with a careers page, onboarding, reviews, eNPS and HR reports in one private workspace for small companies.",
-"page": "apps.html"
-},
-{
-"text": "hr-platform.anvil.app ↗",
-"page": "apps.html"
-},
-{
-"text": "Jev Buddy",
-"page": "apps.html"
-},
-{
-"text": "The friendly developer guide to Jev, the AI decision model: choice, noul and score explained with code, business examples, a playground and a cost calculator.",
-"page": "apps.html"
-},
-{
-"text": "jev-buddy.anvil.app ↗",
-"page": "apps.html"
-},
-{
-"text": "Marguru",
-"page": "apps.html"
-},
-{
-"text": "Describe your business and get copy-ready AI prompts for ads, Google Maps, SEO, content and reporting, in the order an ad agency would do the work.",
-"page": "apps.html"
-},
-{
-"text": "marguru.yourupskill.com ↗",
-"page": "apps.html"
-},
-{
-"text": "MonShop",
-"page": "apps.html"
-},
-{
-"text": "See what independent shops, cafés and restaurants near you have today, from real shelf photos and specials, and get 5% off where you are a regular.",
-"page": "apps.html"
-},
-{
-"text": "monshop.ca ↗",
-"page": "apps.html"
-},
-{
-"text": "Prepsto",
-"page": "apps.html"
-},
-{
-"text": "A feedback panel you drop on any site with one link. Collect, triage and turn customer feedback into user stories, and let people track what happens to their idea.",
-"page": "apps.html"
-},
-{
-"text": "prepsto.com ↗",
-"page": "apps.html"
-},
-{
-"text": "Adorable Science",
-"page": "apps.html"
-},
-{
-"text": "Fuzzy-hearted, well-sourced science news written by the community. Anyone can write an article; Lab Directors review every one before it is published.",
-"page": "apps.html"
-},
-{
-"text": "adorablescience.com ↗",
-"page": "apps.html"
-},
-{
-"text": "AI Expert",
-"page": "apps.html"
-},
-{
-"text": "Free AI engineering training and certificates: RAG, agents, evals, security, LLMOps, fine-tuning and AI product systems, with drills, labs and incident files.",
-"page": "apps.html"
-},
-{
-"text": "aiexpert.yourupskill.com ↗",
-"page": "apps.html"
-},
-{
-"text": "Business Buddy",
-"page": "apps.html"
-},
-{
-"text": "How to open a small business in Montréal, step by step: barber shop, bakery, café, cleaning, trades and more. Permits, taxes, costs and a personal launch plan.",
-"page": "apps.html"
-},
-{
-"text": "business-buddy.anvil.app ↗",
-"page": "apps.html"
-},
-{
-"text": "C-Suite Coach",
-"page": "apps.html"
-},
-{
-"text": "Executive training for the C-suite: real business cases, boardroom challenges and spaced-repetition drills. Earn C-Suite Coach Institute certificates.",
-"page": "apps.html"
-},
-{
-"text": "csuitecoach.yourupskill.com ↗",
+"text": "Courses",
 "page": "apps.html"
 },
 {
@@ -1284,87 +1164,27 @@
 "page": "apps.html"
 },
 {
-"text": "Dealcraft",
+"text": "C-Suite Coach",
 "page": "apps.html"
 },
 {
-"text": "Free business development course with certificates: prospecting, discovery, proposals, negotiation, contracts, partnerships, market expansion and forecasting.",
+"text": "Executive training for the C-suite: real business cases, boardroom challenges and spaced-repetition drills. Earn C-Suite Coach Institute certificates.",
 "page": "apps.html"
 },
 {
-"text": "dealcraft.yourupskill.com ↗",
+"text": "csuitecoach.yourupskill.com ↗",
 "page": "apps.html"
 },
 {
-"text": "Doremi Road",
+"text": "AI Expert",
 "page": "apps.html"
 },
 {
-"text": "A piano-learning game: play notes, chords and progressions on a MIDI keyboard, computer keys or touch screen, train your ear and conquer the Realm of Harmony.",
+"text": "Free AI engineering training and certificates: RAG, agents, evals, security, LLMOps, fine-tuning and AI product systems, with drills, labs and incident files.",
 "page": "apps.html"
 },
 {
-"text": "doremiroad.com ↗",
-"page": "apps.html"
-},
-{
-"text": "Little Hero Books",
-"page": "apps.html"
-},
-{
-"text": "Design a cartoon look-alike of your child, then read, colour, paint or print fairy tales starring them, or write your own. Nineteen stories for ages 3 to 6.",
-"page": "apps.html"
-},
-{
-"text": "littleheroapp.com ↗",
-"page": "apps.html"
-},
-{
-"text": "Master Investor",
-"page": "apps.html"
-},
-{
-"text": "Free investing lessons from beginner to quant: valuing companies, DCF, data sources, risk, trading and backtesting, with reveal-the-answer cards and calculators.",
-"page": "apps.html"
-},
-{
-"text": "masterinvestor.yourupskill.com ↗",
-"page": "apps.html"
-},
-{
-"text": "MrBigStage",
-"page": "apps.html"
-},
-{
-"text": "Step onto a big stage in VR, give your talk to a 3D audience and get coached on your voice: pace, pauses, fillers, pitch, volume and eye contact.",
-"page": "apps.html"
-},
-{
-"text": "mrbigstage.anvil.app ↗",
-"page": "apps.html"
-},
-{
-"text": "Osinty",
-"page": "apps.html"
-},
-{
-"text": "Learn open-source intelligence (OSINT) the way private investigators use it: 42 lessons, realistic fictional case files, a field kit of tools and your own casebook.",
-"page": "apps.html"
-},
-{
-"text": "osinty.yourupskill.com ↗",
-"page": "apps.html"
-},
-{
-"text": "Parapeet",
-"page": "apps.html"
-},
-{
-"text": "Learn everyday French, Spanish and Italian phrases in ten moods: to your boss, a client, a sad friend, your lover. Swipe, play short lessons, keep your streak.",
-"page": "apps.html"
-},
-{
-"text": "parapeet.com ↗",
+"text": "aiexpert.yourupskill.com ↗",
 "page": "apps.html"
 },
 {
@@ -1392,6 +1212,46 @@
 "page": "apps.html"
 },
 {
+"text": "Master Investor",
+"page": "apps.html"
+},
+{
+"text": "Free investing lessons from beginner to quant: valuing companies, DCF, data sources, risk, trading and backtesting, with reveal-the-answer cards and calculators.",
+"page": "apps.html"
+},
+{
+"text": "masterinvestor.yourupskill.com ↗",
+"page": "apps.html"
+},
+{
+"text": "Free",
+"page": "apps.html"
+},
+{
+"text": "Osinty",
+"page": "apps.html"
+},
+{
+"text": "Learn open-source intelligence (OSINT) the way private investigators use it: 42 lessons, realistic fictional case files, a field kit of tools and your own casebook.",
+"page": "apps.html"
+},
+{
+"text": "osinty.yourupskill.com ↗",
+"page": "apps.html"
+},
+{
+"text": "Dealcraft",
+"page": "apps.html"
+},
+{
+"text": "Free business development course with certificates: prospecting, discovery, proposals, negotiation, contracts, partnerships, market expansion and forecasting.",
+"page": "apps.html"
+},
+{
+"text": "dealcraft.yourupskill.com ↗",
+"page": "apps.html"
+},
+{
 "text": "Sales Objections Trainer",
 "page": "apps.html"
 },
@@ -1401,6 +1261,78 @@
 },
 {
 "text": "salesobjections.yourupskill.com ↗",
+"page": "apps.html"
+},
+{
+"text": "Marguru",
+"page": "apps.html"
+},
+{
+"text": "Describe your business and get copy-ready AI prompts for ads, Google Maps, SEO, content and reporting, in the order an ad agency would do the work.",
+"page": "apps.html"
+},
+{
+"text": "marguru.yourupskill.com ↗",
+"page": "apps.html"
+},
+{
+"text": "Business Buddy",
+"page": "apps.html"
+},
+{
+"text": "How to open a small business in Montréal, step by step: barber shop, bakery, café, cleaning, trades and more. Permits, taxes, costs and a personal launch plan.",
+"page": "apps.html"
+},
+{
+"text": "businessbuddy.yourupskill.com ↗",
+"page": "apps.html"
+},
+{
+"text": "MrBigStage",
+"page": "apps.html"
+},
+{
+"text": "Step onto a big stage in VR, give your talk to a 3D audience and get coached on your voice: pace, pauses, fillers, pitch, volume and eye contact.",
+"page": "apps.html"
+},
+{
+"text": "mrbigstage.yourupskill.com ↗",
+"page": "apps.html"
+},
+{
+"text": "Jev Buddy",
+"page": "apps.html"
+},
+{
+"text": "The friendly developer guide to Jev, the AI decision model: choice, noul and score explained with code, business examples, a playground and a cost calculator.",
+"page": "apps.html"
+},
+{
+"text": "jevbuddy.yourupskill.com ↗",
+"page": "apps.html"
+},
+{
+"text": "PowerPipes",
+"page": "apps.html"
+},
+{
+"text": "Free singing game: sing into your microphone, hit the notes and earn stars on a 40-stop road trip across America. Nothing is recorded.",
+"page": "apps.html"
+},
+{
+"text": "powerpipes.yourupskill.com ↗",
+"page": "apps.html"
+},
+{
+"text": "Parapeet",
+"page": "apps.html"
+},
+{
+"text": "Learn everyday French, Spanish and Italian phrases in ten moods: to your boss, a client, a sad friend, your lover. Swipe, play short lessons, keep your streak.",
+"page": "apps.html"
+},
+{
+"text": "parapeet.com ↗",
 "page": "apps.html"
 },
 {
@@ -1416,6 +1348,82 @@
 "page": "apps.html"
 },
 {
+"text": "Topameal",
+"page": "apps.html"
+},
+{
+"text": "Dinner, decided. Topameal picks quick one-pan toppers for the rice, pasta and potatoes you already have, and writes your shopping list for the week.",
+"page": "apps.html"
+},
+{
+"text": "topameal.com ↗",
+"page": "apps.html"
+},
+{
+"text": "Play, make and share.",
+"page": "apps.html"
+},
+{
+"text": "Games, creative studios and apps for doing things together with friends and family.",
+"page": "apps.html"
+},
+{
+"text": "arvifun.com ↗",
+"page": "apps.html"
+},
+{
+"text": "Games",
+"page": "apps.html"
+},
+{
+"text": "City Fun Time",
+"page": "apps.html"
+},
+{
+"text": "Your real neighbourhood, rebuilt in 3D from the map. Run errands, make friends, fall in love, open businesses and take over the blocks. 150+ missions at real places.",
+"page": "apps.html"
+},
+{
+"text": "cityfuntime.arvifun.com ↗",
+"page": "apps.html"
+},
+{
+"text": "Mafia Camp",
+"page": "apps.html"
+},
+{
+"text": "A video party game for 3 to 10 friends: everyone joins one video call in the browser, gets a secret role and plays Mafia (Werewolf) at Camp Moonlake. No accounts.",
+"page": "apps.html"
+},
+{
+"text": "mafiacamp.arvifun.com ↗",
+"page": "apps.html"
+},
+{
+"text": "PhotoHunt",
+"page": "apps.html"
+},
+{
+"text": "Make a photo scavenger hunt in five minutes: snap things at home, kids scan a QR code and race to find and photograph them.",
+"page": "apps.html"
+},
+{
+"text": "photohunt.arvifun.com ↗",
+"page": "apps.html"
+},
+{
+"text": "Snackpuncher",
+"page": "apps.html"
+},
+{
+"text": "A VR punching quest for Meta Quest and WebXR headsets: fight a horde of cartoon fast food across ten lands. Every battle is a workout. Also plays on screens.",
+"page": "apps.html"
+},
+{
+"text": "snackpuncher.arvifun.com ↗",
+"page": "apps.html"
+},
+{
 "text": "Humbeat",
 "page": "apps.html"
 },
@@ -1424,79 +1432,7 @@
 "page": "apps.html"
 },
 {
-"text": "humbeat.anvil.app ↗",
-"page": "apps.html"
-},
-{
-"text": "ImgNovella",
-"page": "apps.html"
-},
-{
-"text": "Make visual novels in your browser: scenes, characters, branching choices and multiple endings. Share a link or export a playable HTML game to sell. No scripting.",
-"page": "apps.html"
-},
-{
-"text": "imgnovella.anvil.app ↗",
-"page": "apps.html"
-},
-{
-"text": "Make Your Own Clothes",
-"page": "apps.html"
-},
-{
-"text": "Draft made-to-measure sewing patterns, redraw them, sew them in 3D on a mannequin with your measurements, and follow a step-by-step making book.",
-"page": "apps.html"
-},
-{
-"text": "make-my-clothes.anvil.app ↗",
-"page": "apps.html"
-},
-{
-"text": "OScreenplay",
-"page": "apps.html"
-},
-{
-"text": "Write the screenplay you keep putting off: story sparks you can remix, characters that react like people, two timelines, structure guides and a proper script editor.",
-"page": "apps.html"
-},
-{
-"text": "oscreenplay.com ↗",
-"page": "apps.html"
-},
-{
-"text": "Reelstuber",
-"page": "apps.html"
-},
-{
-"text": "Drop in a long video: Reelstuber finds the best moments, reframes them to 9:16, adds word-by-word captions and exports MP4 reels. Nothing is uploaded.",
-"page": "apps.html"
-},
-{
-"text": "reelstuber.anvil.app ↗",
-"page": "apps.html"
-},
-{
-"text": "ToonyLoony",
-"page": "apps.html"
-},
-{
-"text": "Build cartoon characters, animate them with joints and sticks, then hold and drag them to record them moving in your own cartoon movie, with voices and music.",
-"page": "apps.html"
-},
-{
-"text": "toonyloony.com ↗",
-"page": "apps.html"
-},
-{
-"text": "VideoBlog Buddy",
-"page": "apps.html"
-},
-{
-"text": "Record your screen and camera, edit, and publish YouTube videos, Shorts and Reels about the apps you build. All in the browser; recordings never leave your computer.",
-"page": "apps.html"
-},
-{
-"text": "videoblog-buddy.anvil.app ↗",
+"text": "humbeat.arvifun.com ↗",
 "page": "apps.html"
 },
 {
@@ -1508,127 +1444,31 @@
 "page": "apps.html"
 },
 {
-"text": "vrtotoon.anvil.app ↗",
+"text": "vrtotoon.arvifun.com ↗",
 "page": "apps.html"
 },
 {
-"text": "WallTracer",
+"text": "ImgNovella",
 "page": "apps.html"
 },
 {
-"text": "Pin a picture to your real wall with your Quest headset, put the controllers down and trace it with a pencil. Hide it with one button to check your lines.",
+"text": "Make visual novels in your browser: scenes, characters, branching choices and multiple endings. Share a link or export a playable HTML game to sell. No scripting.",
 "page": "apps.html"
 },
 {
-"text": "walltracer.anvil.app ↗",
+"text": "imgnovella.arvifun.com ↗",
 "page": "apps.html"
 },
 {
-"text": "Yabanana",
+"text": "Campfire",
 "page": "apps.html"
 },
 {
-"text": "Write bars, poems and hooks over 12 beats built from song and poetry theory. Rhymes, similes and metaphors on tap; share your lyrics, get reviews and upvotes.",
+"text": "A campfire simulated live: fluid-simulated flames, crackles made by chance, logs that char and fall in. Three campsites, a sleep timer, no sign-up.",
 "page": "apps.html"
 },
 {
-"text": "yabanana.com ↗",
-"page": "apps.html"
-},
-{
-"text": "Brain Mechanic",
-"page": "apps.html"
-},
-{
-"text": "A repair manual for the mind: look up ADHD, anxiety, narcissism and upbringing patterns, run free self-checks and find tools. Not medical advice.",
-"page": "apps.html"
-},
-{
-"text": "brain-mechanic.anvil.app ↗",
-"page": "apps.html"
-},
-{
-"text": "CityCrossers",
-"page": "apps.html"
-},
-{
-"text": "The walking club for people who would rather stroll 20 km than sprint 5: join group walks, plan routes with café stops, meet new people and earn points and perks.",
-"page": "apps.html"
-},
-{
-"text": "citycrossers.com ↗",
-"page": "apps.html"
-},
-{
-"text": "Fun To Plan",
-"page": "apps.html"
-},
-{
-"text": "A shared family board for 2 to 4 people: chores, events and wish lists, family chat, recurring tasks that take turns, and brownie points for getting things done.",
-"page": "apps.html"
-},
-{
-"text": "funtoplan.com ↗",
-"page": "apps.html"
-},
-{
-"text": "ArviBook",
-"page": "apps.html"
-},
-{
-"text": "Find and book yoga classes across Montréal studios with one account. Studios get scheduling, passes, teacher subs and pay, with no commission and no contract.",
-"page": "apps.html"
-},
-{
-"text": "health-booker.anvil.app ↗",
-"page": "apps.html"
-},
-{
-"text": "Plan Friday",
-"page": "apps.html"
-},
-{
-"text": "Plan a last-minute weekend dinner party on Friday: send one link, guests pick the day and say what they're bringing, and you lock in the best day. No guest accounts.",
-"page": "apps.html"
-},
-{
-"text": "planfriday.com ↗",
-"page": "apps.html"
-},
-{
-"text": "PoundFighter",
-"page": "apps.html"
-},
-{
-"text": "Micro workouts for your workday, turned into a monster-collecting game: do reps in bed, at your desk or standing, count them by voice, and capture 36 monsters.",
-"page": "apps.html"
-},
-{
-"text": "poundfighter.com ↗",
-"page": "apps.html"
-},
-{
-"text": "Service Request",
-"page": "apps.html"
-},
-{
-"text": "Post a bounty and get help from a neighbour: leaves, snow, junk, moving and 40 other jobs from $20. Pay in cash or Interac e-Transfer, with a quality bonus.",
-"page": "apps.html"
-},
-{
-"text": "service-request.anvil.app ↗",
-"page": "apps.html"
-},
-{
-"text": "Subsudo",
-"page": "apps.html"
-},
-{
-"text": "Virtual fight club: record a shadow-boxing round with your phone or laptop camera, send it as a challenge, and climb the global and city rankings.",
-"page": "apps.html"
-},
-{
-"text": "subsudo.com ↗",
+"text": "campfire.arvifun.com ↗",
 "page": "apps.html"
 },
 {
@@ -1640,19 +1480,7 @@
 "page": "apps.html"
 },
 {
-"text": "tai-chi-please.anvil.app ↗",
-"page": "apps.html"
-},
-{
-"text": "Topameal",
-"page": "apps.html"
-},
-{
-"text": "Dinner, decided. Topameal picks quick one-pan toppers for the rice, pasta and potatoes you already have, and writes your shopping list for the week.",
-"page": "apps.html"
-},
-{
-"text": "topameal.com ↗",
+"text": "taichiplease.arvifun.com ↗",
 "page": "apps.html"
 },
 {
@@ -1668,63 +1496,15 @@
 "page": "apps.html"
 },
 {
-"text": "Campfire",
+"text": "Doremi Road",
 "page": "apps.html"
 },
 {
-"text": "A campfire simulated live: fluid-simulated flames, crackles made by chance, logs that char and fall in. Three campsites, a sleep timer, no sign-up.",
+"text": "A piano-learning game: play notes, chords and progressions on a MIDI keyboard, computer keys or touch screen, train your ear and conquer the Realm of Harmony.",
 "page": "apps.html"
 },
 {
-"text": "campfire.anvil.app ↗",
-"page": "apps.html"
-},
-{
-"text": "City Fun Time",
-"page": "apps.html"
-},
-{
-"text": "Your real neighbourhood, rebuilt in 3D from the map. Run errands, make friends, fall in love, open businesses and take over the blocks. 150+ missions at real places.",
-"page": "apps.html"
-},
-{
-"text": "city-fun-time.anvil.app ↗",
-"page": "apps.html"
-},
-{
-"text": "Mafia Camp",
-"page": "apps.html"
-},
-{
-"text": "A video party game for 3 to 10 friends: everyone joins one video call in the browser, gets a secret role and plays Mafia (Werewolf) at Camp Moonlake. No accounts.",
-"page": "apps.html"
-},
-{
-"text": "mafia-camp-game.anvil.app ↗",
-"page": "apps.html"
-},
-{
-"text": "PerfectCast",
-"page": "apps.html"
-},
-{
-"text": "Fan-cast the newest romantasy books: every character, your dream celebrity collage, and what the whole fandom picks. Swoon over and comment on other readers' casts.",
-"page": "apps.html"
-},
-{
-"text": "perfectcast.anvil.app ↗",
-"page": "apps.html"
-},
-{
-"text": "PhotoHunt",
-"page": "apps.html"
-},
-{
-"text": "Make a photo scavenger hunt in five minutes: snap things at home, kids scan a QR code and race to find and photograph them.",
-"page": "apps.html"
-},
-{
-"text": "photohunt.anvil.app ↗",
+"text": "doremiroad.com ↗",
 "page": "apps.html"
 },
 {
@@ -1740,27 +1520,347 @@
 "page": "apps.html"
 },
 {
-"text": "Snackpuncher",
+"text": "PoundFighter",
 "page": "apps.html"
 },
 {
-"text": "A VR punching quest for Meta Quest and WebXR headsets: fight a horde of cartoon fast food across ten lands. Every battle is a workout. Also plays on screens.",
+"text": "Micro workouts for your workday, turned into a monster-collecting game: do reps in bed, at your desk or standing, count them by voice, and capture 36 monsters.",
 "page": "apps.html"
 },
 {
-"text": "snackpuncher.anvil.app ↗",
+"text": "poundfighter.com ↗",
 "page": "apps.html"
 },
 {
-"text": "Add a Robot",
+"text": "Subsudo",
 "page": "apps.html"
 },
 {
-"text": "Build a camera robot on wheels with a Raspberry Pi, an Arduino or an old phone, install it with one command, and drive it live from any browser over WebRTC.",
+"text": "Virtual fight club: record a shadow-boxing round with your phone or laptop camera, send it as a challenge, and climb the global and city rankings.",
 "page": "apps.html"
 },
 {
-"text": "addarobot.com ↗",
+"text": "subsudo.com ↗",
+"page": "apps.html"
+},
+{
+"text": "ToonyLoony",
+"page": "apps.html"
+},
+{
+"text": "Build cartoon characters, animate them with joints and sticks, then hold and drag them to record them moving in your own cartoon movie, with voices and music.",
+"page": "apps.html"
+},
+{
+"text": "toonyloony.com ↗",
+"page": "apps.html"
+},
+{
+"text": "Creativity",
+"page": "apps.html"
+},
+{
+"text": "Reelstuber",
+"page": "apps.html"
+},
+{
+"text": "Drop in a long video: Reelstuber finds the best moments, reframes them to 9:16, adds word-by-word captions and exports MP4 reels. Nothing is uploaded.",
+"page": "apps.html"
+},
+{
+"text": "reelstuber.anvil.app ↗",
+"page": "apps.html"
+},
+{
+"text": "VideoBlog Buddy",
+"page": "apps.html"
+},
+{
+"text": "Record your screen and camera, edit, and publish YouTube videos, Shorts and Reels about the apps you build. All in the browser; recordings never leave your computer.",
+"page": "apps.html"
+},
+{
+"text": "videoblog-buddy.anvil.app ↗",
+"page": "apps.html"
+},
+{
+"text": "Hookline",
+"page": "apps.html"
+},
+{
+"text": "A free LinkedIn writing studio: hooks that survive the see-more fold, posts in your own voice, a calm calendar and honest analytics. Optional AI.",
+"page": "apps.html"
+},
+{
+"text": "hookline.anvil.app ↗",
+"page": "apps.html"
+},
+{
+"text": "WallTracer",
+"page": "apps.html"
+},
+{
+"text": "Pin a picture to your real wall with your Quest headset, put the controllers down and trace it with a pencil. Hide it with one button to check your lines.",
+"page": "apps.html"
+},
+{
+"text": "walltracer.anvil.app ↗",
+"page": "apps.html"
+},
+{
+"text": "Make Your Own Clothes",
+"page": "apps.html"
+},
+{
+"text": "Draft made-to-measure sewing patterns, redraw them, sew them in 3D on a mannequin with your measurements, and follow a step-by-step making book.",
+"page": "apps.html"
+},
+{
+"text": "make-my-clothes.anvil.app ↗",
+"page": "apps.html"
+},
+{
+"text": "Yabanana",
+"page": "apps.html"
+},
+{
+"text": "Write bars, poems and hooks over 12 beats built from song and poetry theory. Rhymes, similes and metaphors on tap; share your lyrics, get reviews and upvotes.",
+"page": "apps.html"
+},
+{
+"text": "yabanana.com ↗",
+"page": "apps.html"
+},
+{
+"text": "OScreenplay",
+"page": "apps.html"
+},
+{
+"text": "Write the screenplay you keep putting off: story sparks you can remix, characters that react like people, two timelines, structure guides and a proper script editor.",
+"page": "apps.html"
+},
+{
+"text": "oscreenplay.com ↗",
+"page": "apps.html"
+},
+{
+"text": "Little Hero App",
+"page": "apps.html"
+},
+{
+"text": "Design a cartoon look-alike of your child, then read, colour, paint or print fairy tales starring them, or write your own. Nineteen stories for ages 3 to 6.",
+"page": "apps.html"
+},
+{
+"text": "littleheroapp.com ↗",
+"page": "apps.html"
+},
+{
+"text": "Social",
+"page": "apps.html"
+},
+{
+"text": "PerfectCast",
+"page": "apps.html"
+},
+{
+"text": "Fan-cast the newest romantasy books: every character, your dream celebrity collage, and what the whole fandom picks. Swoon over and comment on other readers' casts.",
+"page": "apps.html"
+},
+{
+"text": "perfectcast.anvil.app ↗",
+"page": "apps.html"
+},
+{
+"text": "Fun To Plan",
+"page": "apps.html"
+},
+{
+"text": "A shared family board for 2 to 4 people: chores, events and wish lists, family chat, recurring tasks that take turns, and brownie points for getting things done.",
+"page": "apps.html"
+},
+{
+"text": "funtoplan.com ↗",
+"page": "apps.html"
+},
+{
+"text": "Plan Friday",
+"page": "apps.html"
+},
+{
+"text": "Plan a last-minute weekend dinner party on Friday: send one link, guests pick the day and say what they're bringing, and you lock in the best day. No guest accounts.",
+"page": "apps.html"
+},
+{
+"text": "planfriday.com ↗",
+"page": "apps.html"
+},
+{
+"text": "Adorable Science",
+"page": "apps.html"
+},
+{
+"text": "Fuzzy-hearted, well-sourced science news written by the community. Anyone can write an article; Lab Directors review every one before it is published.",
+"page": "apps.html"
+},
+{
+"text": "adorablescience.com ↗",
+"page": "apps.html"
+},
+{
+"text": "Run a business.",
+"page": "apps.html"
+},
+{
+"text": "Tools and customer systems for small businesses: bookings, HR, forms, monitoring, compliance and more.",
+"page": "apps.html"
+},
+{
+"text": "arvioffice.com ↗",
+"page": "apps.html"
+},
+{
+"text": "Business tools",
+"page": "apps.html"
+},
+{
+"text": "Fillfox",
+"page": "apps.html"
+},
+{
+"text": "A free form builder: write a form like a document, share a link, see every answer and where people stopped. Logic, quizzes and signatures included.",
+"page": "apps.html"
+},
+{
+"text": "fillfox.anvil.app ↗",
+"page": "apps.html"
+},
+{
+"text": "HR Platform",
+"page": "apps.html"
+},
+{
+"text": "Employee records, org chart, time off, hiring with a careers page, onboarding, reviews, eNPS and HR reports in one private workspace for small companies.",
+"page": "apps.html"
+},
+{
+"text": "hr-platform.anvil.app ↗",
+"page": "apps.html"
+},
+{
+"text": "ML Showcase",
+"page": "apps.html"
+},
+{
+"text": "52 working AI demos: face tracking, private transcripts, voices, background removal, receipt reading, meaning search and Claude agents, with install steps.",
+"page": "apps.html"
+},
+{
+"text": "mlshowcase.anvil.app ↗",
+"page": "apps.html"
+},
+{
+"text": "Ticker Desk",
+"page": "apps.html"
+},
+{
+"text": "Free market terminal with a command line: type NVDA for its chart, WEI for world markets, SPY BT to backtest a rule, PORT for portfolio risk and VaR.",
+"page": "apps.html"
+},
+{
+"text": "tickerdesk.anvil.app ↗",
+"page": "apps.html"
+},
+{
+"text": "Prepsto",
+"page": "apps.html"
+},
+{
+"text": "A feedback panel you drop on any site with one link. Collect, triage and turn customer feedback into user stories, and let people track what happens to their idea.",
+"page": "apps.html"
+},
+{
+"text": "prepsto.com ↗",
+"page": "apps.html"
+},
+{
+"text": "Customers and bookings",
+"page": "apps.html"
+},
+{
+"text": "Good Landlord",
+"page": "apps.html"
+},
+{
+"text": "Track rent, expenses, mortgage and long-term profit for your rentals, and give tenants a private, tamper-evident record of messages and repairs.",
+"page": "apps.html"
+},
+{
+"text": "good-landlord.anvil.app ↗",
+"page": "apps.html"
+},
+{
+"text": "ArviBook",
+"page": "apps.html"
+},
+{
+"text": "Find and book yoga classes across Montréal studios with one account. Studios get scheduling, passes, teacher subs and pay, with no commission and no contract.",
+"page": "apps.html"
+},
+{
+"text": "arvibook.com ↗",
+"page": "apps.html"
+},
+{
+"text": "ArviStay",
+"page": "apps.html"
+},
+{
+"text": "Make a beautiful Art Nouveau website for your hotel: rooms, videos, 360-degree tours, a 3D neighbourhood map and an hour-by-hour stay plan for every kind of guest.",
+"page": "apps.html"
+},
+{
+"text": "arvistay.com ↗",
+"page": "apps.html"
+},
+{
+"text": "Ideas being tested.",
+"page": "apps.html"
+},
+{
+"text": "Startup ideas still looking for their market, and tools built for one person's own projects.",
+"page": "apps.html"
+},
+{
+"text": "arkvital.com",
+"page": "apps.html"
+},
+{
+"text": "Startup ideas",
+"page": "apps.html"
+},
+{
+"text": "Service Request",
+"page": "apps.html"
+},
+{
+"text": "Post a bounty and get help from a neighbour: leaves, snow, junk, moving and 40 other jobs from $20. Pay in cash or Interac e-Transfer, with a quality bonus.",
+"page": "apps.html"
+},
+{
+"text": "service-request.anvil.app ↗",
+"page": "apps.html"
+},
+{
+"text": "Better Than Marketplace",
+"page": "apps.html"
+},
+{
+"text": "Sell the stuff you don't need in seconds: snap a photo with your phone, give it a name, done. No categories, no forms, no fees. Browse what neighbours sell nearby.",
+"page": "apps.html"
+},
+{
+"text": "bettermart.anvil.app ↗",
 "page": "apps.html"
 },
 {
@@ -1776,15 +1876,43 @@
 "page": "apps.html"
 },
 {
-"text": "CarChoice",
+"text": "HappenTown",
 "page": "apps.html"
 },
 {
-"text": "Filter 268 car models by price, power, range, cargo, seats, towing and features, shortlist five, search the marketplaces and spot the listing that's priced well.",
+"text": "HappenTown reads Montréal and Riga council minutes, permits and zoning changes and tells you when one reaches your street, restaurant or hotel.",
 "page": "apps.html"
 },
 {
-"text": "carchoice.anvil.app ↗",
+"text": "happentown.anvil.app ↗",
+"page": "apps.html"
+},
+{
+"text": "CityCrossers",
+"page": "apps.html"
+},
+{
+"text": "The walking club for people who would rather stroll 20 km than sprint 5: join group walks, plan routes with café stops, meet new people and earn points and perks.",
+"page": "apps.html"
+},
+{
+"text": "citycrossers.com ↗",
+"page": "apps.html"
+},
+{
+"text": "MonShop",
+"page": "apps.html"
+},
+{
+"text": "See what independent shops, cafés and restaurants near you have today, from real shelf photos and specials, and get 5% off where you are a regular.",
+"page": "apps.html"
+},
+{
+"text": "monshop.ca ↗",
+"page": "apps.html"
+},
+{
+"text": "Personal project tools",
 "page": "apps.html"
 },
 {
@@ -1797,6 +1925,42 @@
 },
 {
 "text": "faves-buddy.anvil.app ↗",
+"page": "apps.html"
+},
+{
+"text": "Brain Mechanic",
+"page": "apps.html"
+},
+{
+"text": "A repair manual for the mind: look up ADHD, anxiety, narcissism and upbringing patterns, run free self-checks and find tools. Not medical advice.",
+"page": "apps.html"
+},
+{
+"text": "brain-mechanic.anvil.app ↗",
+"page": "apps.html"
+},
+{
+"text": "CarChoice",
+"page": "apps.html"
+},
+{
+"text": "Filter 268 car models by price, power, range, cargo, seats, towing and features, shortlist five, search the marketplaces and spot the listing that's priced well.",
+"page": "apps.html"
+},
+{
+"text": "carchoice.anvil.app ↗",
+"page": "apps.html"
+},
+{
+"text": "Add a Robot",
+"page": "apps.html"
+},
+{
+"text": "Build a camera robot on wheels with a Raspberry Pi, an Arduino or an old phone, install it with one command, and drive it live from any browser over WebRTC.",
+"page": "apps.html"
+},
+{
+"text": "addarobot.com ↗",
 "page": "apps.html"
 },
 {

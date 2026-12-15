@@ -46,8 +46,6 @@ The same list as a web page: https://arkvital.com/apps.html
 - [Agent Studio](https://pitch-for-rxchainge.anvil.app/): Build a talking, bilingual agent from one expert's notes. Every answer is drafted from their sources and approved by them before it goes live.
 - [AI Expert](https://aiexpert.yourupskill.com/): Free AI engineering training and certificates: RAG, agents, evals, security, LLMOps, fine-tuning and AI product systems, with drills, labs and incident files.
 - [ArviBook](https://arvibook.com/): Find and book yoga classes across Montréal studios with one account. Studios get scheduling, passes, teacher subs and pay, with no commission and no contract.
-- [ArviFun](https://arvifun.com/): Fifteen browser games and playful toys from one small studio: arcade, party, VR workouts, music and cartoon makers, each at its own address.
-- [ArviOffice](https://arvioffice.com/): Thirteen business apps from one studio: bookings for restaurants, hotels and studios, rental books, HR, forms, feedback, compliance and website robots.
 - [ArviStay](https://arvistay.com/): Make a beautiful Art Nouveau website for your hotel: rooms, videos, 360-degree tours, a 3D neighbourhood map and an hour-by-hour stay plan for every kind of guest.
 - [AutoAgile](https://autoagile.anvil.app/): Kanban, sprints and roadmaps for crews of humans and AI developers. Complexity-gate estimates, an agent API, and levels that unlock as your crew matures.
 - [Better Than Marketplace](https://bettermart.anvil.app/): Sell the stuff you don't need in seconds: snap a photo with your phone, give it a name, done. No categories, no forms, no fees. Browse what neighbours sell nearby.
@@ -104,6 +102,7 @@ The same list as a web page: https://arkvital.com/apps.html
 - [Spoken Miles](https://spokenmiles.com/): 45-minute hands-free audio lessons for the car: hear English, say it in Spanish, French or Italian. Lifetime access, works offline. Lesson 1 free.
 - [Subsudo](https://subsudo.com/): Virtual fight club: record a shadow-boxing round with your phone or laptop camera, send it as a challenge, and climb the global and city rankings.
 - [Tai Chi Please](https://taichiplease.arvifun.com/): Gentle morning tai chi in a bamboo forest: guided sessions with a 3D teacher, qigong, lymph self-massage and the 24-step form. Start without signing up.
+- [Ticker Desk](https://tickerdesk.anvil.app/): Free market terminal with a command line: type NVDA for its chart, WEI for world markets, SPY BT to backtest a rule, PORT for portfolio risk and VaR.
 - [ToonyLoony](https://toonyloony.com/): Build cartoon characters, animate them with joints and sticks, then hold and drag them to record them moving in your own cartoon movie, with voices and music.
 - [Topameal](https://topameal.com/): Dinner, decided. Topameal picks quick one-pan toppers for the rice, pasta and potatoes you already have, and writes your shopping list for the week.
 - [VideoBlog Buddy](https://videoblog-buddy.anvil.app/): Record your screen and camera, edit, and publish YouTube videos, Shorts and Reels about the apps you build. All in the browser; recordings never leave your computer.
