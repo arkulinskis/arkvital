@@ -3,8 +3,8 @@
    Master copy: APP_MAKER/portfolio-orbit/orbit.js -> copied to ArkVital/assets/orbit.js and addanapp-forms/theme/assets/.
 
    PortfolioOrbit.mount(canvas, data, opts) -> {focus(hubKey), destroy()}
-     data = {center: {name}, hubs: [{key, name, domain, pending, line, color, sections: [{name, apps: [{key, name, url, host, pending}]}]}]}
-     opts = {ink, muted, line, font, pendingLabel, pendingTip, words: {...}, onHub(key), listHref(key)}
+     data = {center: {name}, hubs: [{key, name, domain, pending, line, color, countText (optional), sections: [{name, apps: [{key, name, url, host, pending}]}]}]}
+     opts = {ink, muted, line, font, pendingLabel, pendingTip, words: {...}, onHub(key or null), listHref(key)}
    Navigation: a bar of homes above the picture (All + one button per home) and zoom buttons; picking a home flies the
    camera to it and opens a panel listing its apps as real links. Apps whose address still waits for its HTTPS
    certificate are shown with "Opens soon" and no link. Drag to turn, hover for names, click a home to fly there,
@@ -76,7 +76,7 @@
     nodes.push(center);
     data.hubs.forEach(function (h, i) {
       var a = i / H * Math.PI * 2;
-      var hub = { kind: 'hub', key: h.key, name: h.name, line: h.line || '', domain: h.domain, pending: !!h.pending,
+      var hub = { kind: 'hub', key: h.key, name: h.name, line: h.line || '', domain: h.domain, pending: !!h.pending, countText: h.countText,
                   color: h.color, sections: h.sections, p: [Math.cos(a), (i % 2 ? 0.12 : -0.12), Math.sin(a)], r: 11, apps: [] };
       hubs.push(hub); nodes.push(hub);
       var all = [];
@@ -137,7 +137,7 @@
       var x = el('button', '', '×'); x.type = 'button'; x.setAttribute('aria-label', words.close); x.title = words.close;
       x.addEventListener('click', function () { focusHub(null, true); });
       head.appendChild(x); panel.appendChild(head);
-      panel.appendChild(el('p', 'po-line', h.line + ' · ' + words.apps.replace('{n}', h.apps.length)));
+      panel.appendChild(el('p', 'po-line', h.line + ' · ' + (h.countText || words.apps.replace('{n}', h.apps.length))));
       var dom = el('p', 'po-dom'); dom.appendChild(domainLink(h.domain, h.pending, words.visit)); panel.appendChild(dom);
       h.sections.forEach(function (s) {
         if (!s.apps.length) return;
@@ -319,7 +319,7 @@
       hover = null; hl = null;
       fillPanel(h);
       size();
-      if (fromUser && h && opts.onHub) opts.onHub(h.key);
+      if (fromUser && opts.onHub) opts.onHub(h ? h.key : null);
       kick();
     }
 
