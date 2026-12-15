@@ -632,5 +632,14 @@
 "Free market terminal with a command line: type NVDA for its chart, WEI for world markets, SPY BT to backtest a rule, PORT for portfolio risk and VaR.": "Bezmaksas tirgus terminālis ar komandrindu: ieraksti NVDA tā grafikam, WEI pasaules tirgiem, SPY BT noteikuma pārbaudei vēsturē, PORT portfeļa riskam un VaR.",
 "Certificate pending": "Sertifikāts gaidāms",
 "This new address is waiting for its security certificate. It should open within a few days.": "Šī jaunā adrese gaida drošības sertifikātu. Tai vajadzētu atvērties dažu dienu laikā.",
-"Drag to turn it. Click a home to jump to its apps, or an app to open it.": "Velc, lai pagrieztu. Noklikšķini uz mājas, lai redzētu tās lietotnes, vai uz lietotnes, lai to atvērtu."
+"Drag to turn it. Click a home to jump to its apps, or an app to open it.": "Velc, lai pagrieztu. Noklikšķini uz mājas, lai redzētu tās lietotnes, vai uz lietotnes, lai to atvērtu.",
+"Pick a home to fly to it and see its apps. Drag to turn, click an app to open its site.": "Izvēlieties māju, lai aizlidotu pie tās un redzētu tās lietotnes. Velciet, lai grieztu, noklikšķiniet uz lietotnes, lai atvērtu tās vietni.",
+"All homes": "Visas mājas",
+"Zoom in": "Tuvināt",
+"Zoom out": "Tālināt",
+"Back to all homes": "Atpakaļ pie visām mājām",
+"Opens soon": "Drīz atvērsies",
+"Visit": "Apmeklēt",
+"See them in the list": "Skatīt sarakstā",
+"Portfolio navigator": "Portfeļa navigators"
 }

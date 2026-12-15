@@ -284,7 +284,7 @@
 })();
 
 // Lab: the 3D portfolio navigator (assets/orbit.js). Hub lines and section names are read from the page itself, so
-// translated pages show them in their own language. Clicking a home scrolls to its apps.
+// translated pages show them in their own language, and so are the navigator's words (#orbit-words).
 (() => {
   const canvas = document.getElementById('orbit');
   const src = document.getElementById('orbit-data');
@@ -294,16 +294,20 @@
   data.hubs.forEach((h) => {
     const line = document.querySelector('.hub-card[href="#' + h.key + '"] .hub-line');
     if (line) h.line = line.textContent;
-    const heads = document.querySelectorAll('#' + h.key + ' .hub-sec h3');
+    const heads = document.querySelectorAll('#' + h.key + ' .hub-sec > h3');
     h.sections.forEach((s, i) => { if (heads[i] && heads[i].firstChild) s.name = heads[i].firstChild.textContent.trim(); });
   });
   const tpl = document.getElementById('cert-pending-tpl');
+  const words = {};
+  document.querySelectorAll('#orbit-words [data-k]').forEach((s) => { words[s.dataset.k] = s.textContent; });
   const css = getComputedStyle(document.documentElement);
   PortfolioOrbit.mount(canvas, data, {
     ink: css.getPropertyValue('--ink').trim() || '#1d1b16',
     muted: css.getPropertyValue('--muted').trim() || '#6b6458',
     font: 'Inter, system-ui, sans-serif',
     pendingLabel: tpl ? tpl.textContent : 'Certificate pending',
-    onHub: (key) => { const el = document.getElementById(key); if (el) setTimeout(() => el.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }), 700); },
+    pendingTip: tpl ? tpl.title : '',
+    words,
+    listHref: (key) => '#' + key,
   });
 })();

@@ -631,5 +631,14 @@
 "Free market terminal with a command line: type NVDA for its chart, WEI for world markets, SPY BT to backtest a rule, PORT for portfolio risk and VaR.": "Terminal de mercado gratuita con línea de comandos: escribe NVDA para su gráfico, WEI para los mercados mundiales, SPY BT para probar una regla con datos históricos y PORT para el riesgo y el VaR de la cartera.",
 "Certificate pending": "Certificado pendiente",
 "This new address is waiting for its security certificate. It should open within a few days.": "Esta nueva dirección está esperando su certificado de seguridad. Debería abrir en unos días.",
-"Drag to turn it. Click a home to jump to its apps, or an app to open it.": "Arrástralo para girarlo. Haz clic en una casa para ver sus apps, o en una app para abrirla."
+"Drag to turn it. Click a home to jump to its apps, or an app to open it.": "Arrástralo para girarlo. Haz clic en una casa para ver sus apps, o en una app para abrirla.",
+"Pick a home to fly to it and see its apps. Drag to turn, click an app to open its site.": "Elige una casa para viajar hasta ella y ver sus aplicaciones. Arrastra para girar, haz clic en una aplicación para abrir su sitio.",
+"All homes": "Todas las casas",
+"Zoom in": "Acercar",
+"Zoom out": "Alejar",
+"Back to all homes": "Volver a todas las casas",
+"Opens soon": "Disponible pronto",
+"Visit": "Visitar",
+"See them in the list": "Verlas en la lista",
+"Portfolio navigator": "Navegador del portafolio"
 }

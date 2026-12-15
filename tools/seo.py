@@ -274,7 +274,7 @@ def apps_page(apps):
     header = header.replace(' aria-current="page" href="work.html"', ' href="work.html"')
     header = header.replace('<a href="apps.html">Lab</a>', '<a aria-current="page" href="apps.html">Lab</a>')
     footer = shell[shell.index("</main>") + len("</main>"):]
-    footer = footer.replace('<script src="assets/site.js', '<script src="assets/orbit.js?v=3" defer></script><script src="assets/site.js', 1)
+    footer = footer.replace('<script src="assets/site.js', '<script src="assets/orbit.js?v=4" defer></script><script src="assets/site.js', 1)
     head = shell[:shell.index("<body")]
     title = "Lab — Vitalijs Arkulinskis"
     desc = ("Lab: %d side products Vitalijs Arkulinskis built to test ideas and learn new technology, from compliance "
@@ -334,14 +334,19 @@ def apps_page(apps):
                         '<span class="hub-n">%d apps</span></a></li>' % (h["key"], e(h["name"]), e(h["line"]), n) for h, n in hubs_in)
     HUB_COLORS = {"yourupskill": "#4f46e5", "arvifun": "#c2410c", "arvioffice": "#1f4d3a", "arkvital": "#a16207"}
     orbit_data = {"center": {"name": "Addanapp"}, "hubs": [
-        {"key": h["key"], "name": h["name"], "domain": h["domain"], "line": h["line"], "color": HUB_COLORS.get(h["key"], "#555"),
+        {"key": h["key"], "name": h["name"], "domain": h["domain"], "pending": h["domain"] in CERT_PENDING,
+         "line": h["line"], "color": HUB_COLORS.get(h["key"], "#555"),
          "sections": [{"name": sec["name"], "apps": [{"key": k, "name": by_key[k]["name"], "url": by_key[k]["url"], "host": by_key[k]["host"],
                                                       "pending": by_key[k]["host"] in CERT_PENDING}
                                                      for k in sec["apps"] if k in by_key]} for sec in h["sections"]]}
         for h, n in hubs_in]}
     orbit = ('<div class="orbit-wrap"><canvas class="orbit" id="orbit"></canvas>'
-             '<p class="orbit-hint">Drag to turn it. Click a home to jump to its apps, or an app to open it.</p>'
+             '<p class="orbit-hint">Pick a home to fly to it and see its apps. Drag to turn, click an app to open its site.</p>'
              '<span class="cert-pending" id="cert-pending-tpl" hidden title="%s">Certificate pending</span>'
+             '<div id="orbit-words" hidden><span data-k="all">All homes</span><span data-k="zoomIn">Zoom in</span>'
+             '<span data-k="zoomOut">Zoom out</span><span data-k="close">Back to all homes</span><span data-k="soon">Opens soon</span>'
+             '<span data-k="visit">Visit</span><span data-k="list">See them in the list</span>'
+             '<span data-k="nav">Portfolio navigator</span><span data-k="apps">{n} apps</span></div>'
              '<script type="application/json" id="orbit-data">%s</script></div>'
              % (PENDING_TIP, json.dumps(orbit_data, ensure_ascii=False).replace("</", "<\\/")))
     intro = ('<section class="section hubs-intro" aria-labelledby="hubs-h"><div class="wrap"><div class="section-head"><p class="kicker">How the Lab is organised</p>'

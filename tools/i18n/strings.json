@@ -1032,7 +1032,7 @@
 "page": "apps.html"
 },
 {
-"text": "Drag to turn it. Click a home to jump to its apps, or an app to open it.",
+"text": "Pick a home to fly to it and see its apps. Drag to turn, click an app to open its site.",
 "page": "apps.html"
 },
 {
@@ -1041,6 +1041,42 @@
 },
 {
 "text": "Certificate pending",
+"page": "apps.html"
+},
+{
+"text": "All homes",
+"page": "apps.html"
+},
+{
+"text": "Zoom in",
+"page": "apps.html"
+},
+{
+"text": "Zoom out",
+"page": "apps.html"
+},
+{
+"text": "Back to all homes",
+"page": "apps.html"
+},
+{
+"text": "Opens soon",
+"page": "apps.html"
+},
+{
+"text": "Visit",
+"page": "apps.html"
+},
+{
+"text": "See them in the list",
+"page": "apps.html"
+},
+{
+"text": "Portfolio navigator",
+"page": "apps.html"
+},
+{
+"text": "{n} apps",
 "page": "apps.html"
 },
 {

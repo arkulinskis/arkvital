@@ -632,5 +632,14 @@
 "Free market terminal with a command line: type NVDA for its chart, WEI for world markets, SPY BT to backtest a rule, PORT for portfolio risk and VaR.": "Бесплатный рыночный терминал с командной строкой: введите NVDA для графика, WEI для мировых рынков, SPY BT для проверки правила на истории, PORT для риска портфеля и VaR.",
 "Certificate pending": "Сертификат ожидается",
 "This new address is waiting for its security certificate. It should open within a few days.": "Этот новый адрес ждёт сертификат безопасности. Он должен заработать в ближайшие дни.",
-"Drag to turn it. Click a home to jump to its apps, or an app to open it.": "Потяните, чтобы повернуть. Нажмите на дом, чтобы перейти к его приложениям, или на приложение, чтобы открыть его."
+"Drag to turn it. Click a home to jump to its apps, or an app to open it.": "Потяните, чтобы повернуть. Нажмите на дом, чтобы перейти к его приложениям, или на приложение, чтобы открыть его.",
+"Pick a home to fly to it and see its apps. Drag to turn, click an app to open its site.": "Выберите дом, чтобы перелететь к нему и увидеть его приложения. Перетаскивайте, чтобы вращать, нажмите на приложение, чтобы открыть его сайт.",
+"All homes": "Все дома",
+"Zoom in": "Приблизить",
+"Zoom out": "Отдалить",
+"Back to all homes": "Назад ко всем домам",
+"Opens soon": "Скоро откроется",
+"Visit": "Открыть",
+"See them in the list": "Посмотреть в списке",
+"Portfolio navigator": "Навигатор портфолио"
 }
