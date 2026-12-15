@@ -640,3 +640,5 @@ body{background:var(--bg);color:var(--ink);font-family:var(--sans)}
 @media(max-width:900px){.hub-cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:480px){.hub-cards{grid-template-columns:1fr}}
 @media (prefers-reduced-motion:reduce){.hub-card{transition:none}.hub-card:hover{transform:none}}
+.cert-pending{display:inline-block;align-self:flex-start;margin-top:6px;padding:2px 8px;border-radius:999px;border:1px dashed var(--muted);color:var(--muted);font:600 .68rem/1.5 var(--sans);letter-spacing:.04em;cursor:help;white-space:nowrap}
+.hub-about .cert-pending{margin:0 0 0 8px;vertical-align:middle}

@@ -38,6 +38,16 @@ FEATURED = ["clearstone", "robointern", "sheetsmith", "autoagile", "restres", "v
 PORTFOLIO = json.loads((MAKER / "portfolio.json").read_text(encoding="utf-8"))
 HUBS = PORTFOLIO["hubs"]
 SECTION_OF = {k: (h, sec) for h in HUBS for sec in h["sections"] for k in sec["apps"]}
+# Addresses still waiting for their HTTPS certificate (APP_MAKER/dns/certs_pending.py): labelled so visitors know why.
+try:
+    CERT_PENDING = set(json.loads((MAKER / "cert_pending.json").read_text(encoding="utf-8"))["pending"])
+except OSError:
+    CERT_PENDING = set()
+PENDING_TIP = "This new address is waiting for its security certificate. It should open within a few days."
+
+
+def pending_tag(host):
+    return ('<span class="cert-pending" title="%s">Certificate pending</span>' % PENDING_TIP) if host in CERT_PENDING else ""
 PAGES = ["index.html", "work.html", "consulting.html", "apps.html", "blogs.html", "blog_1.html", "blog_2.html", "blog_3.html", "privacy.html"]
 AI_BOTS = ["GPTBot", "OAI-SearchBot", "ChatGPT-User", "ClaudeBot", "Claude-SearchBot", "Claude-User", "PerplexityBot",
            "Perplexity-User", "Google-Extended", "Applebot-Extended", "Amazonbot", "meta-externalagent", "DuckAssistBot",
@@ -236,10 +246,11 @@ def home_picks(text, apps):
     cards = "".join(
         '<a class="project app-pick" data-key="%s" href="%s" target="_blank" rel="noopener">'
         '<img src="assets/img/apps/%s.webp" alt="" width="720" height="450" loading="lazy">'
-        '<div><span class="project-type">%s</span><h3>%s</h3><p>%s</p><span class="project-link">%s ↗</span></div></a>'
-        % (e(a["key"]), e(a["url"]), e(a["key"]), e(group_of(a)), e(a["name"]), e(a["description"]), e(a["host"])) for a in first)
+        '<div><span class="project-type">%s</span><h3>%s</h3><p>%s</p><span class="project-link">%s ↗</span>%s</div></a>'
+        % (e(a["key"]), e(a["url"]), e(a["key"]), e(group_of(a)), e(a["name"]), e(a["description"]), e(a["host"]),
+           pending_tag(a["host"])) for a in first)
     data = json.dumps([{"key": a["key"], "name": a["name"], "url": a["url"], "host": a["host"], "description": a["description"],
-                        "group": group_of(a)} for a in have], ensure_ascii=False).replace("</", "<\\/")
+                        "group": group_of(a), "pending": a["host"] in CERT_PENDING} for a in have], ensure_ascii=False).replace("</", "<\\/")
     block = ('<section class="section home-apps" aria-labelledby="home-apps-h"><div class="wrap"><div class="section-head">'
              '<p class="kicker">My work through Addanapp</p><h2 id="home-apps-h">From restaurant bookings to music theory games.</h2>'
              '<p class="lead">I’ve built %d live apps for businesses, learners, families and creators. Here are three, picked at random.</p></div>'
@@ -247,8 +258,9 @@ def home_picks(text, apps):
              '<div class="section-end apps-actions"><button class="btn btn-ghost" type="button" data-app-shuffle hidden>Shuffle <span aria-hidden="true">↻</span></button>'
              '<a class="btn btn-primary" href="apps.html">See all %d apps <span aria-hidden="true">→</span></a>'
              '<a class="text-link" href="projects.html">Selected work <span aria-hidden="true">→</span></a>'
-             '<span class="visually-hidden" id="app-picks-status" aria-live="polite"></span></div></div>'
-             '<script type="application/json" id="app-picks-data">%s</script></section>' % (len(apps), cards, len(apps), data))
+             '<span class="visually-hidden" id="app-picks-status" aria-live="polite"></span>'
+             '<span class="cert-pending" id="cert-pending-tpl" hidden title="%s">Certificate pending</span></div></div>'
+             '<script type="application/json" id="app-picks-data">%s</script></section>' % (len(apps), cards, len(apps), PENDING_TIP, data))
     i, j = text.index(HOME_START) + len(HOME_START), text.index(HOME_END)
     return text[:i] + block + text[j:]
 
@@ -288,7 +300,8 @@ def apps_page(apps):
             shot = ('<img class="app-shot" src="assets/img/apps/%s.webp" alt="" width="720" height="450" loading="lazy">' % e(a["key"])
                     if (HERE / "assets" / "img" / "apps" / (a["key"] + ".webp")).exists() else "")
             out.append('<li class="app-card">%s<div class="app-body"><h3><a href="%s" target="_blank" rel="noopener">%s</a></h3><p>%s</p>'
-                       '<span class="app-host">%s ↗</span>%s</div></li>' % (shot, e(a["url"]), e(a["name"]), e(a["description"]), e(a["host"]), free))
+                       '<span class="app-host">%s ↗</span>%s%s</div></li>' % (shot, e(a["url"]), e(a["name"]), e(a["description"]), e(a["host"]),
+                                                                       pending_tag(a["host"]), free))
         return "".join(out)
 
     parts, hubs_in = [], []
@@ -307,7 +320,7 @@ def apps_page(apps):
         if not n:
             continue
         hubs_in.append((h, n))
-        link = ('<a href="https://%s/" target="_blank" rel="noopener">%s ↗</a>' % (e(h["domain"]), e(h["domain"]))
+        link = ('<a href="https://%s/" target="_blank" rel="noopener">%s ↗</a>%s' % (e(h["domain"]), e(h["domain"]), pending_tag(h["domain"]))
                 if h["key"] != "arkvital" else '<span>arkvital.com</span>')
         body = "".join('<div class="hub-sec"><h3>%s <span>%d</span></h3><ul class="app-dir">%s</ul></div>'
                        % (e(sec["name"]), len(items), cards_of(items)) for sec, items in secs)

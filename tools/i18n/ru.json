@@ -629,5 +629,7 @@
 "Customers and bookings": "Клиенты и бронирования",
 "Startup ideas": "Стартап-идеи",
 "Personal project tools": "Инструменты для личных проектов",
-"Free market terminal with a command line: type NVDA for its chart, WEI for world markets, SPY BT to backtest a rule, PORT for portfolio risk and VaR.": "Бесплатный рыночный терминал с командной строкой: введите NVDA для графика, WEI для мировых рынков, SPY BT для проверки правила на истории, PORT для риска портфеля и VaR."
+"Free market terminal with a command line: type NVDA for its chart, WEI for world markets, SPY BT to backtest a rule, PORT for portfolio risk and VaR.": "Бесплатный рыночный терминал с командной строкой: введите NVDA для графика, WEI для мировых рынков, SPY BT для проверки правила на истории, PORT для риска портфеля и VaR.",
+"Certificate pending": "Сертификат ожидается",
+"This new address is waiting for its security certificate. It should open within a few days.": "Этот новый адрес ждёт сертификат безопасности. Он должен заработать в ближайшие дни."
 }

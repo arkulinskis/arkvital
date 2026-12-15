@@ -628,5 +628,7 @@
 "Customers and bookings": "Clientes y reservas",
 "Startup ideas": "Ideas de startup",
 "Personal project tools": "Herramientas para proyectos personales",
-"Free market terminal with a command line: type NVDA for its chart, WEI for world markets, SPY BT to backtest a rule, PORT for portfolio risk and VaR.": "Terminal de mercado gratuita con línea de comandos: escribe NVDA para su gráfico, WEI para los mercados mundiales, SPY BT para probar una regla con datos históricos y PORT para el riesgo y el VaR de la cartera."
+"Free market terminal with a command line: type NVDA for its chart, WEI for world markets, SPY BT to backtest a rule, PORT for portfolio risk and VaR.": "Terminal de mercado gratuita con línea de comandos: escribe NVDA para su gráfico, WEI para los mercados mundiales, SPY BT para probar una regla con datos históricos y PORT para el riesgo y el VaR de la cartera.",
+"Certificate pending": "Certificado pendiente",
+"This new address is waiting for its security certificate. It should open within a few days.": "Esta nueva dirección está esperando su certificado de seguridad. Debería abrir en unos días."
 }

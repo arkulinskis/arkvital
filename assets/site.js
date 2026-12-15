@@ -185,10 +185,13 @@
   // translated pages live one folder down (/fr/ etc.): take the path to assets/ from this script's own src
   const base = ((document.querySelector('script[src*="site.js"]') || {}).getAttribute?.('src') || '').replace(/assets\/site\.js.*$/, '');
   const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  // "Certificate pending" label, already translated in the page (hidden template made by tools/seo.py)
+  const tpl = document.getElementById('cert-pending-tpl');
+  const pendingTag = tpl ? `<span class="cert-pending" title="${esc(tpl.title)}">${esc(tpl.textContent)}</span>` : '';
   const card = (a) => `<a class="project app-pick" href="${esc(a.url)}" target="_blank" rel="noopener">`
     + `<img src="${base}assets/img/apps/${esc(a.key)}.webp" alt="" width="720" height="450" loading="lazy">`
     + `<div><span class="project-type">${esc(a.group)}</span><h3>${esc(a.name)}</h3><p>${esc(a.description)}</p>`
-    + `<span class="project-link">${esc(a.host)} ↗</span></div></a>`;
+    + `<span class="project-link">${esc(a.host)} ↗</span>${a.pending ? pendingTag : ''}</div></a>`;
   let shown = [...box.querySelectorAll('[data-key]')].map((el) => el.dataset.key);
   const pick = () => {
     const pool = apps.filter((a) => !shown.includes(a.key));
