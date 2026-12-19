@@ -70,6 +70,7 @@ The same list as a web page: https://arkvital.com/apps.html
 - [HR Platform](https://hr.arvioffice.com/): Employee records, org chart, time off, hiring with a careers page, onboarding, reviews, eNPS and HR reports in one private workspace for small companies.
 - [Humbeat](https://humbeat.arvifun.com/): Make any song in your browser: pick a style from hopecore to heavy metal, record your voice with auto-tune, and hum a melody that becomes any instrument.
 - [ImgNovella](https://imgnovella.arvifun.com/): Make visual novels in your browser: scenes, characters, branching choices and multiple endings. Share a link or export a playable HTML game to sell. No scripting.
+- [Innovation Lead](https://innovation.yourupskill.com/): Free course for strategy and innovation leads, pre-sales and forward-deployed engineers: RFPs, business cases, AI hype vs impact, data, executives.
 - [Jev Buddy](https://jevbuddy.yourupskill.com/): The friendly developer guide to Jev, the AI decision model: choice, noul and score explained with code, business examples, a playground and a cost calculator.
 - [Little Hero App](https://littleheroapp.com/): Design a cartoon look-alike of your child, then read, colour, paint or print fairy tales starring them, or write your own. Nineteen stories for ages 3 to 6.
 - [Logsteps](https://logsteps.com/): Walk a room with your phone and get a 3D model you can replay, measure, pin notes on, share with a link and edit on your computer.
@@ -84,6 +85,7 @@ The same list as a web page: https://arkvital.com/apps.html
 - [Osinty](https://osinty.yourupskill.com/): Learn open-source intelligence (OSINT) the way private investigators use it: 42 lessons, realistic fictional case files, a field kit of tools and your own casebook.
 - [Parapeet](https://parapeet.com/): Learn everyday French, Spanish and Italian phrases in ten moods: to your boss, a client, a sad friend, your lover. Swipe, play short lessons, keep your streak.
 - [PerfectCast](https://perfectcast.arvifun.com/): Fan-cast the newest romantasy books: every character, your dream celebrity collage, and what the whole fandom picks. Swoon over and comment on other readers' casts.
+- [Photobooth](https://photobooth.arvifun.com/): A free online photobooth for parties, weddings and work events: face-tracked bunny ears and Santa hats, strips, GIFs, boomerangs and a live photo wall.
 - [PhotoHunt](https://photohunt.arvifun.com/): Make a photo scavenger hunt in five minutes: snap things at home, kids scan a QR code and race to find and photograph them.
 - [Plan Friday](https://planfriday.com/): Plan a last-minute weekend dinner party on Friday: send one link, guests pick the day and say what they're bringing, and you lock in the best day. No guest accounts.
 - [PlanPlate](https://planplate.com/): Run bookings for all your restaurants: opening hours, a drag-and-drop floor plan, automatic approvals, menus, specials, events and a booking form for your website.
@@ -98,13 +100,14 @@ The same list as a web page: https://arkvital.com/apps.html
 - [Sales Objections Trainer](https://salesobjections.yourupskill.com/): 1,000 voiced B2B sales objections with model answers. Hear the buyer, record your answer, hear what works for that medium.
 - [Service Request](https://servicerequest.arkvital.com/): Post a bounty and get help from a neighbour: leaves, snow, junk, moving and 40 other jobs from $20. Pay in cash or Interac e-Transfer, with a quality bonus.
 - [Sheetsmith](https://sheetsmith.arvioffice.com/): Upload an Excel workbook with its tables, formulas, rules and VBA macros and get a web app plus a small Python server that runs on your local network.
-- [Snackpuncher](https://snackpuncher.arvifun.com/): A VR punching quest for Meta Quest and WebXR headsets: fight a horde of cartoon fast food across ten lands. Every battle is a workout. Also plays on screens.
+- [Snackpuncher](https://snackpuncher.arvifun.com/): A VR punching quest for Meta Quest and WebXR headsets: fight a horde of cartoon fast food across ten lands. Every battle is a workout. No headset? Use your webcam.
 - [Spoken Miles](https://spokenmiles.com/): 45-minute hands-free audio lessons for the car: hear English, say it in Spanish, French or Italian. Lifetime access, works offline. Lesson 1 free.
 - [Subsudo](https://subsudo.com/): Virtual fight club: record a shadow-boxing round with your phone or laptop camera, send it as a challenge, and climb the global and city rankings.
 - [Tai Chi Please](https://taichiplease.arvifun.com/): Gentle morning tai chi in a bamboo forest: guided sessions with a 3D teacher, qigong, lymph self-massage and the 24-step form. Start without signing up.
 - [Ticker Desk](https://tickerdesk.arvioffice.com/): Free market terminal with a command line: type NVDA for its chart, WEI for world markets, SPY BT to backtest a rule, PORT for portfolio risk and VaR.
 - [ToonyLoony](https://toonyloony.com/): Build cartoon characters, animate them with joints and sticks, then hold and drag them to record them moving in your own cartoon movie, with voices and music.
 - [Topameal](https://topameal.com/): Dinner, decided. Topameal picks quick one-pan toppers for the rice, pasta and potatoes you already have, and writes your shopping list for the week.
+- [Twoinlove](https://twoinlove.yourupskill.com/): A free relationship helper for adults 25+ in any couple: find what's knotted, take check-ups, box old hurts and grow together with small habits.
 - [VideoBlog Buddy](https://videoblog.arvifun.com/): Record your screen and camera, edit, and publish YouTube videos, Shorts and Reels about the apps you build. All in the browser; recordings never leave your computer.
 - [VitalRPA](https://vitalrpa.com/): Website robots for busy teams: uptime checks every hour, SSL and domain expiry watch, a visitor beacon under 1 KB, and playbooks that act when something breaks.
 - [VRtoToon](https://vrtotoon.arvifun.com/): Make 3D cartoons in your browser: perform every character yourself in a VR headset or with the mouse, direct on your computer, export video or Blender files.
