@@ -276,7 +276,7 @@ def apps_page(apps):
     footer = shell[shell.index("</main>") + len("</main>"):]
     footer = footer.replace('<script src="assets/site.js', '<script src="assets/orbit.js?v=5" defer></script><script src="assets/site.js', 1)
     head = shell[:shell.index("<body")]
-    title = "Lab — Vitalijs Arkulinskis"
+    title = "Lab - Vitalijs Arkulinskis"
     desc = ("Lab: %d side products Vitalijs Arkulinskis built to test ideas and learn new technology, from compliance "
             "checklists and ML assistants to learning apps and games." % len(apps))
     head = re.sub(r'<meta name="description" content="[^"]*">', lambda m: '<meta name="description" content="%s">' % e(desc), head)

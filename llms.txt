@@ -9,14 +9,14 @@ The site is in English, with full translations in French (https://arkvital.com/f
 ## Pages
 
 - [Vitalijs Arkulinskis | Technical Product Manager, SaaS, Data & AI Products](https://arkvital.com/)
-- [Work — Vitalijs Arkulinskis](https://arkvital.com/work.html)
-- [Consulting — Vitalijs Arkulinskis](https://arkvital.com/consulting.html)
-- [Lab — Vitalijs Arkulinskis](https://arkvital.com/apps.html)
-- [Interests — Vitalijs Arkulinskis](https://arkvital.com/blogs.html)
-- [The hidden work behind good work — Vitalijs Arkulinskis](https://arkvital.com/blog_1.html)
-- [Looking for problems for AI to solve — Vitalijs Arkulinskis](https://arkvital.com/blog_2.html)
-- [Don’t dismiss the silly idea — Vitalijs Arkulinskis](https://arkvital.com/blog_3.html)
-- [Privacy — Vitalijs Arkulinskis](https://arkvital.com/privacy.html)
+- [Work - Vitalijs Arkulinskis](https://arkvital.com/work.html)
+- [Consulting - Vitalijs Arkulinskis](https://arkvital.com/consulting.html)
+- [Lab - Vitalijs Arkulinskis](https://arkvital.com/apps.html)
+- [Interests - Vitalijs Arkulinskis](https://arkvital.com/blogs.html)
+- [The hidden work behind good work - Vitalijs Arkulinskis](https://arkvital.com/blog_1.html)
+- [Looking for problems for AI to solve - Vitalijs Arkulinskis](https://arkvital.com/blog_2.html)
+- [Don’t dismiss the silly idea - Vitalijs Arkulinskis](https://arkvital.com/blog_3.html)
+- [Privacy - Vitalijs Arkulinskis](https://arkvital.com/privacy.html)
 
 ## Free books
 
