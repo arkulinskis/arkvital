@@ -70,8 +70,8 @@
     var still = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
     var ctx = canvas.getContext('2d');
 
-    // ---- the 3D model: hubs on a ring, apps on a small shell round their hub (sections kept together)
-    var nodes = [], hubs = [], H = data.hubs.length;
+    // ---- the 3D model: hubs on a ring, each hub's sections (sub-groups) round it, apps on a small shell round their section
+    var nodes = [], hubs = [], secs = [], H = data.hubs.length;
     var center = { kind: 'center', name: data.center.name, p: [0, 0, 0], r: 15 };
     nodes.push(center);
     data.hubs.forEach(function (h, i) {
@@ -79,14 +79,23 @@
       var hub = { kind: 'hub', key: h.key, name: h.name, line: h.line || '', domain: h.domain, pending: !!h.pending, countText: h.countText,
                   color: h.color, sections: h.sections, p: [Math.cos(a), (i % 2 ? 0.12 : -0.12), Math.sin(a)], r: 11, apps: [] };
       hubs.push(hub); nodes.push(hub);
-      var all = [];
-      h.sections.forEach(function (s) { s.apps.forEach(function (ap) { all.push({ app: ap, sec: s.name }); }); });
-      var shell = 0.24 + Math.min(all.length, 30) * 0.006;
-      all.forEach(function (it, j) {
-        var f = fib(all.length, j);
-        var n = { kind: 'app', app: it.app, sec: it.sec, hub: hub, color: h.color, r: 4.2,
-                  p: [hub.p[0] + f[0] * shell, hub.p[1] + f[1] * shell * 0.8, hub.p[2] + f[2] * shell] };
-        hub.apps.push(n); nodes.push(n);
+      // sections fan out in an arc above the hub (screen up is -y), so the hub's own label below stays clear from
+      // any angle; a little outward so they clear the centre spokes
+      var u = [Math.cos(a), 0, Math.sin(a)], tg = [-Math.sin(a), 0, Math.cos(a)];
+      var list = h.sections.filter(function (s) { return s.apps.length; }), K = list.length, R = K > 1 ? 0.36 : 0.25;
+      hub.secs = [];
+      list.forEach(function (s, j) {
+        var b = -Math.PI / 2 + (K > 1 ? (j / (K - 1) - 0.5) * 2.1 : 0), cb = Math.cos(b), sb = Math.sin(b);
+        var shell = 0.05 + Math.min(s.apps.length, 20) * 0.0045;
+        var sec = { kind: 'sec', name: s.name, data: s, hub: hub, color: h.color, r: 6, shell: shell, apps: [],
+                    p: [hub.p[0] + R * cb * tg[0] + 0.14 * u[0], hub.p[1] + R * sb, hub.p[2] + R * cb * tg[2] + 0.14 * u[2]] };
+        hub.secs.push(sec); secs.push(sec); nodes.push(sec);
+        s.apps.forEach(function (ap, k) {
+          var f = fib(s.apps.length, k);
+          var n = { kind: 'app', app: ap, sec: s.name, secNode: sec, hub: hub, color: h.color, r: 4,
+                    p: [sec.p[0] + f[0] * shell, sec.p[1] + f[1] * shell, sec.p[2] + f[2] * shell] };
+          sec.apps.push(n); hub.apps.push(n); nodes.push(n);
+        });
       });
     });
     canvas.setAttribute('role', 'img');
@@ -120,7 +129,7 @@
     });
     bar.appendChild(zoomBox);
 
-    var rows = {}; // app key -> panel row, for highlighting
+    var rows = {}, secBoxes = {}; // app key -> panel row, section name -> panel box, for highlighting
     function domainLink(host, pending, label) {
       if (pending) {
         var s = el('span'); s.appendChild(el('span', 'po-off', host)); s.appendChild(document.createTextNode(' '));
@@ -130,7 +139,7 @@
       return a;
     }
     function fillPanel(h) {
-      panel.textContent = ''; rows = {};
+      panel.textContent = ''; rows = {}; secBoxes = {};
       if (!h) { panel.hidden = true; return; }
       var head = el('div', 'po-ph'), d = el('span', 'po-dot'); d.style.background = h.color;
       head.appendChild(d); head.appendChild(el('strong', '', h.name));
@@ -143,6 +152,10 @@
         if (!s.apps.length) return;
         var box = el('div', 'po-sec'), hd = el('h4', '', s.name + ' '); hd.appendChild(el('span', '', '' + s.apps.length));
         box.appendChild(hd);
+        var secNode = h.secs.filter(function (x) { return x.data === s; })[0];
+        hd.addEventListener('mouseenter', function () { hl = secNode; draw(); });
+        hd.addEventListener('mouseleave', function () { hl = null; draw(); });
+        secBoxes[s.name] = box;
         var ul = el('ul');
         s.apps.forEach(function (ap) {
           var li = el('li');
@@ -167,7 +180,7 @@
     }
 
     // ---- camera: yaw/pitch turn the model, look = the point we fly to, zoom = how close
-    var yaw = 0.5, pitch = 0.42, yawTo = null, spin = still ? 0 : 0.0016;
+    var yaw = 0.5, pitch = 0.42, yawTo = null, spin = still ? 0 : 0.00014; // radians per ms: one turn in ~45 s
     var look = [0, 0, 0], lookTo = [0, 0, 0], zoom = 1, zoomTo = 1, userZoom = 1;
     var W = 0, Hh = 0, dpr = 1, scale = 1, cx = 0, cy = 0;
     var focus = null, hover = null, hl = null, drag = null, raf = 0, visible = true, last = 0;
@@ -180,7 +193,7 @@
       // the ring plus an app shell reaches ~1.45 x scale at the front (perspective), so frame for that
       scale = Math.min(W * 0.31, Hh * 0.4);
       var side = focus && W > 720 ? 320 : 0; // the panel covers the right side on wide screens
-      cx = (W - side) / 2; cy = Hh * (focus ? 0.5 : 0.45);
+      cx = (W - side) / 2; cy = Hh * (focus ? 0.5 : 0.52); // the groups sit above their homes, so the picture is top-heavy
       draw();
     }
 
@@ -213,24 +226,28 @@
       }
       ctx.strokeStyle = lineCol; ctx.lineWidth = 1; ctx.setLineDash([3, 5]); ctx.stroke(); ctx.setLineDash([]);
 
-      // spokes: centre -> hub -> apps
+      // spokes: centre -> hub -> section -> apps
       hubs.forEach(function (h) {
         var on = !focus || focus === h;
         ctx.strokeStyle = hexA(h.color, on ? 0.35 : 0.1); ctx.lineWidth = 1.4;
         ctx.beginPath(); ctx.moveTo(c.x, c.y); ctx.lineTo(h.s.x, h.s.y); ctx.stroke();
-        ctx.lineWidth = 0.7;
-        h.apps.forEach(function (n) {
-          ctx.strokeStyle = hexA(h.color, (on ? 0.22 : 0.05) * Math.min(1, n.s.k));
-          ctx.beginPath(); ctx.moveTo(h.s.x, h.s.y); ctx.lineTo(n.s.x, n.s.y); ctx.stroke();
+        h.secs.forEach(function (sc) {
+          ctx.strokeStyle = hexA(h.color, on ? 0.4 : 0.08); ctx.lineWidth = 1.1;
+          ctx.beginPath(); ctx.moveTo(h.s.x, h.s.y); ctx.lineTo(sc.s.x, sc.s.y); ctx.stroke();
+          ctx.lineWidth = 0.7;
+          sc.apps.forEach(function (n) {
+            ctx.strokeStyle = hexA(h.color, (on ? 0.22 : 0.05) * Math.min(1, n.s.k));
+            ctx.beginPath(); ctx.moveTo(sc.s.x, sc.s.y); ctx.lineTo(n.s.x, n.s.y); ctx.stroke();
+          });
         });
       });
 
       // nodes back to front
       var order = nodes.slice().sort(function (a, b) { return b.s.z - a.s.z; });
       order.forEach(function (n) {
-        var s = n.s, dim = focus && n.kind === 'app' && n.hub !== focus;
+        var s = n.s, dim = focus && n.kind !== 'hub' && n.hub && n.hub !== focus;
         var depth = Math.max(0.35, Math.min(1, 1.15 - s.z * 0.45));
-        var r = n.r * s.k * (n === mark ? 1.6 : 1);
+        var r = n.r * s.k * (n === mark ? 1.6 : mark && mark.kind === 'sec' && n.secNode === mark ? 1.3 : 1);
         if (n.kind === 'center') {
           var g = ctx.createRadialGradient(s.x - r * 0.4, s.y - r * 0.4, 1, s.x, s.y, r * 1.2);
           g.addColorStop(0, '#ffffff'); g.addColorStop(1, ink);
@@ -243,6 +260,11 @@
           var g2 = ctx.createRadialGradient(s.x - r * 0.4, s.y - r * 0.4, 1, s.x, s.y, r * 1.3);
           g2.addColorStop(0, hexA(col, 0.55)); g2.addColorStop(1, col);
           ctx.fillStyle = g2; ctx.beginPath(); ctx.arc(s.x, s.y, r * (focus === n ? 1.25 : 1), 0, 7); ctx.fill();
+        } else if (n.kind === 'sec') { // a ring: a group, not a product
+          ctx.fillStyle = '#fff'; ctx.beginPath(); ctx.arc(s.x, s.y, r, 0, 7); ctx.fill();
+          ctx.strokeStyle = col; ctx.lineWidth = 2.2; ctx.stroke();
+          ctx.fillStyle = hexA(col, 0.35); ctx.beginPath(); ctx.arc(s.x, s.y, r * 0.42, 0, 7); ctx.fill();
+          if (n === mark) { ctx.strokeStyle = ink; ctx.lineWidth = 1.5; ctx.beginPath(); ctx.arc(s.x, s.y, r + 4, 0, 7); ctx.stroke(); }
         } else {
           ctx.fillStyle = n.app.pending ? '#fff' : col; ctx.beginPath(); ctx.arc(s.x, s.y, r, 0, 7); ctx.fill();
           if (n.app.pending) { // hollow + dashed: address waiting for its certificate
@@ -258,7 +280,7 @@
       // labels: centre, hubs, and the focused hub's apps that face us
       ctx.textAlign = 'center'; ctx.textBaseline = 'top';
       ctx.font = '700 13px ' + font;
-      label(center.name, c.x, c.y + center.r * c.k + 6, ink);
+      ctx.globalAlpha = focus ? 0.45 : 1; label(center.name, c.x, c.y + center.r * c.k + 6, ink); ctx.globalAlpha = 1;
       hubs.forEach(function (h) {
         var s = h.s, a = focus && focus !== h ? 0.45 : 1;
         ctx.globalAlpha = a * Math.max(0.5, Math.min(1, 1.2 - s.z * 0.5));
@@ -269,10 +291,20 @@
         label(h.line + ' · ' + h.apps.length, s.x, s.y + h.r * s.k + 8 + 17 * fk, muted);
         ctx.globalAlpha = 1;
       });
+      // section names above their cluster of apps (hidden for homes that are not the chosen one)
+      ctx.textBaseline = 'bottom';
+      secs.forEach(function (sc) {
+        if (focus && sc.hub !== focus) return;
+        var s = sc.s, top = s.y - sc.shell * scale * zoom * s.k - 3;
+        ctx.globalAlpha = Math.max(0.45, Math.min(1, 1.15 - s.z * 0.5));
+        ctx.font = (focus ? '700 12px ' : '600 10.5px ') + font;
+        label(sc.name + ' · ' + sc.apps.length, s.x, top, focus ? ink : muted);
+        ctx.globalAlpha = 1;
+      });
       if (focus) {
         ctx.font = '500 11px ' + font; ctx.textAlign = 'left'; ctx.textBaseline = 'middle';
         focus.apps.forEach(function (n) {
-          if ((n.s.z - focus.s.z < 0.02 && zoom > 1.3) || n === mark) label(n.app.name, n.s.x + 8, n.s.y, n.app.pending ? muted : ink);
+          if ((n.s.z - focus.s.z < 0.02 && zoom > 2.6) || n === mark || (mark && mark === n.secNode)) label(n.app.name, n.s.x + 8, n.s.y, n.app.pending ? muted : ink);
         });
       }
       if (hover) tip(hover);
@@ -281,6 +313,7 @@
     function tip(n) {
       var lines = n.kind === 'app' ? [n.app.name, n.hub.name + ' · ' + n.sec, n.app.host + (n.app.pending ? '  ·  ' + pendingLabel : '')]
                 : n.kind === 'hub' ? [n.name, n.line, n.domain + ' · ' + n.apps.length]
+                : n.kind === 'sec' ? [n.name, n.hub.name + ' · ' + words.apps.replace('{n}', n.apps.length)]
                 : [n.name];
       ctx.font = '600 12px ' + font;
       var w = Math.max.apply(null, lines.map(function (l) { return ctx.measureText(l).width; })) + 20, h = lines.length * 17 + 12;
@@ -299,7 +332,7 @@
       var b = canvas.getBoundingClientRect(), x = ev.clientX - b.left, y = ev.clientY - b.top, best = null, bd = 1e9;
       nodes.forEach(function (n) {
         if (!n.s) return;
-        if (focus && n.kind === 'app' && n.hub !== focus) return; // only the chosen home's apps are clickable
+        if (focus && n.kind !== 'hub' && n.hub && n.hub !== focus) return; // only the chosen home's apps are clickable
         var d = Math.hypot(n.s.x - x, n.s.y - y), lim = Math.max(9, n.r * n.s.k + 5);
         if (d < lim && (d - n.s.z * 4) < bd) { bd = d - n.s.z * 4; best = n; }
       });
@@ -313,7 +346,7 @@
         var a = Math.atan2(h.p[2], h.p[0]);
         var target = -Math.PI / 2 - a, d = target - yaw;
         d = Math.atan2(Math.sin(d), Math.cos(d));
-        yawTo = yaw + d; lookTo = h.p.slice(); zoomTo = 2.1 * userZoom;
+        yawTo = yaw + d; lookTo = [h.p[0], h.p[1] - 0.17, h.p[2]]; zoomTo = 2.1 * userZoom; // aim between hub and its groups
       } else { lookTo = [0, 0, 0]; zoomTo = userZoom; }
       if (still) { if (yawTo !== null) yaw = yawTo; yawTo = null; look = lookTo.slice(); zoom = zoomTo; }
       hover = null; hl = null;
@@ -340,6 +373,12 @@
       window.open(n.app.url, '_blank', 'noopener');
     }
 
+    function openSec(sc) { // fly to its home and point at the section in the list
+      if (focus !== sc.hub) focusHub(sc.hub, true);
+      var box = secBoxes[sc.name];
+      if (box) { panel.scrollTop = box.offsetTop - 8; hl = sc; draw(); setTimeout(function () { if (hl === sc) { hl = null; draw(); } }, 2200); }
+    }
+
     // ---- input
     canvas.addEventListener('pointerdown', function (ev) {
       drag = { x: ev.clientX, y: ev.clientY, yaw: yaw, pitch: pitch, moved: false };
@@ -363,6 +402,7 @@
       var n = pick(ev);
       if (!n || n.kind === 'center') { if (focus) focusHub(null, true); return; }
       if (n.kind === 'hub') { focusHub(n === focus ? null : n, true); return; }
+      if (n.kind === 'sec') { openSec(n); return; }
       openApp(n);
     });
     wrap.addEventListener('keydown', function (ev) {

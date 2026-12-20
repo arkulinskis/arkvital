@@ -274,7 +274,7 @@ def apps_page(apps):
     header = header.replace(' aria-current="page" href="work.html"', ' href="work.html"')
     header = header.replace('<a href="apps.html">Lab</a>', '<a aria-current="page" href="apps.html">Lab</a>')
     footer = shell[shell.index("</main>") + len("</main>"):]
-    footer = footer.replace('<script src="assets/site.js', '<script src="assets/orbit.js?v=4" defer></script><script src="assets/site.js', 1)
+    footer = footer.replace('<script src="assets/site.js', '<script src="assets/orbit.js?v=5" defer></script><script src="assets/site.js', 1)
     head = shell[:shell.index("<body")]
     title = "Lab — Vitalijs Arkulinskis"
     desc = ("Lab: %d side products Vitalijs Arkulinskis built to test ideas and learn new technology, from compliance "
