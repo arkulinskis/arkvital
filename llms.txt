@@ -10,6 +10,7 @@ The site is in English, with full translations in French (https://arkvital.com/f
 
 - [Vitalijs Arkulinskis | Technical Product Manager, SaaS, Data & AI Products](https://arkvital.com/)
 - [Work - Vitalijs Arkulinskis](https://arkvital.com/work.html)
+- [3D Timeline - Vitalijs Arkulinskis](https://arkvital.com/3d-timeline.html)
 - [Consulting - Vitalijs Arkulinskis](https://arkvital.com/consulting.html)
 - [Lab - Vitalijs Arkulinskis](https://arkvital.com/apps.html)
 - [Interests - Vitalijs Arkulinskis](https://arkvital.com/blogs.html)

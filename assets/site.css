@@ -650,3 +650,6 @@ body{background:var(--bg);color:var(--ink);font-family:var(--sans)}
 .cert-pending[hidden]{display:none}
 @media(max-width:560px){.orbit-hint{position:static;padding:0 12px 10px}}
 .orbit-hint{position:static;padding:0 12px 12px}
+/* 3D Timeline button in the menu (2026-12-25) */
+.site-header .nav-links .nav-3d{border:1px solid #f7bd50;border-radius:4px;color:#f7bd50}
+.site-header .nav-links .nav-3d:hover,.site-header .nav-links .nav-3d[aria-current="page"]{background:#f7bd50;color:#272727!important}

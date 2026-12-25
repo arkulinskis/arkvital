@@ -48,7 +48,7 @@ PENDING_TIP = "This new address is waiting for its security certificate. It shou
 
 def pending_tag(host):
     return ('<span class="cert-pending" title="%s">Certificate pending</span>' % PENDING_TIP) if host in CERT_PENDING else ""
-PAGES = ["index.html", "work.html", "consulting.html", "apps.html", "blogs.html", "blog_1.html", "blog_2.html", "blog_3.html", "privacy.html"]
+PAGES = ["index.html", "work.html", "3d-timeline.html", "consulting.html", "apps.html", "blogs.html", "blog_1.html", "blog_2.html", "blog_3.html", "privacy.html"]
 AI_BOTS = ["GPTBot", "OAI-SearchBot", "ChatGPT-User", "ClaudeBot", "Claude-SearchBot", "Claude-User", "PerplexityBot",
            "Perplexity-User", "Google-Extended", "Applebot-Extended", "Amazonbot", "meta-externalagent", "DuckAssistBot",
            "MistralAI-User", "CCBot"]
